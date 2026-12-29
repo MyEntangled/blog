@@ -1,0 +1,66 @@
+[
+  {
+    "id": "formulate",
+    "title": "Formulating the problem",
+    "hue": 1,
+    "groups": [
+      "edges",
+      "square-roots",
+      "constraints"
+    ],
+    "acts": "lowers the normalization factor $\\lambda$ or the exponent $a$",
+    "idea": "Before the polynomial is chosen, we decide which operator is block-encoded, where its relevant eigenvalues lie in $[-1,1]$, and which access model we use. These choices determine how the cost scales."
+  },
+  {
+    "id": "target",
+    "title": "Choosing the target function",
+    "hue": 2,
+    "groups": [
+      "easier-targets",
+      "splitting",
+      "beyond"
+    ],
+    "acts": "relaxes what the polynomial must resolve: the width $\\delta$ and the error $\\varepsilon$",
+    "idea": "The degree is determined by the function that one asks for, which may differ from the function that one actually needs. A smoother function, an approximation on only a part of the spectrum, or a filter in place of $1/x$ can give the same answer at a lower degree."
+  },
+  {
+    "id": "construct",
+    "title": "Constructing the polynomial",
+    "hue": 3,
+    "groups": [
+      "construction"
+    ],
+    "acts": "lowers the constant factor $C$ and the maximum of $|P|$, on which $p$ depends",
+    "idea": "For a fixed target and error, the construction determines the constant factor in the degree. It also determines the maximum of $|P|$ on $[-1,1]$, and with it the success probability."
+  },
+  {
+    "id": "phases",
+    "title": "Computing the phase factors",
+    "hue": 4,
+    "groups": [
+      "phases"
+    ],
+    "acts": "costs no queries, but determines whether the polynomial can be used",
+    "idea": "A classical computer calculates the phase factors before the quantum circuit runs. This does not change the number of queries. However, a polynomial can be used only if its phase factors can be computed, so this condition is also relevant in the earlier stages."
+  },
+  {
+    "id": "trade",
+    "title": "Trading circuit depth for repetitions",
+    "hue": 5,
+    "groups": [
+      "randomization"
+    ],
+    "acts": "replaces one deep circuit by shorter circuits and more runs",
+    "idea": "If the output is an expectation value, one deep circuit can be replaced by many shorter ones. These methods use random choices or additional copies of the state."
+  },
+  {
+    "id": "open",
+    "title": "Open directions",
+    "hue": 6,
+    "appendix": true,
+    "groups": [
+      "open"
+    ],
+    "idea": "Suggestions for further work, none of which is an established QSP technique."
+  }
+]

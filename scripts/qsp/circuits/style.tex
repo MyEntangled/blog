@@ -1,0 +1,28 @@
+% Shared preamble of the circuits: fonts and colours of the site.
+% Words are set in Fira Sans, formulas in Computer Modern, which KaTeX uses in the text of the pages.
+\usepackage{fontspec}
+\IfFontExistsTF{Fira Sans}{\setmainfont{Fira Sans}}{}
+\usepackage{amsmath}
+\usepackage{braket}
+\usepackage{tikz}
+\usetikzlibrary{quantikz2}
+
+\definecolor{ink}{HTML}{1F2421}
+\definecolor{inksoft}{HTML}{52514E}
+\definecolor{clay}{HTML}{D0642C}
+\definecolor{blue}{HTML}{2F69B3}
+\definecolor{teal}{HTML}{22998A}
+
+% Three kinds of gates: queries, rotations, and everything else.
+\tikzset{
+  query/.style={draw=clay, fill=clay!14, line width=0.7pt, rounded corners=1.5pt},
+  rotation/.style={draw=blue, fill=blue!13, line width=0.7pt, rounded corners=1.5pt},
+  other/.style={draw=teal, fill=teal!13, line width=0.7pt, rounded corners=1.5pt},
+}
+\tikzcdset{column sep=0.3cm, row sep=0.28cm}
+
+\AtBeginDocument{\color{ink}}
+
+% All circuits have the same width, so that their letters have the same size on the page.
+\newlength{\figurewidth}
+\setlength{\figurewidth}{405pt}

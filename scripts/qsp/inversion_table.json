@@ -1,0 +1,46 @@
+{
+ "100": {
+  "kappa": 100,
+  "eta": 1e-06,
+  "ci_n": 726,
+  "ci_degree": 1451,
+  "ci_peak_over_kappa": 1.759229717320129,
+  "ci_rel_error": 9.882433651936222e-07,
+  "ci_total": 400968.11796125356,
+  "cks_b": 151971,
+  "cks_degree": 2697,
+  "cks_peak_over_kappa": 2.4878218351923054,
+  "cks_total": 1053950.2196987253,
+  "filter_degree": 1452,
+  "shortcut_known_norm": 1485.5231328804193,
+  "shortcut_optimal_bound": 7050.628608586248
+ },
+ "20": {
+  "kappa": 20,
+  "eta": 1e-06,
+  "ci_n": 145,
+  "ci_degree": 289,
+  "ci_peak_over_kappa": 1.7581661223758522,
+  "ci_rel_error": 9.965621706754392e-07,
+  "ci_total": 15962.746726416184,
+  "cks_b": 6079,
+  "cks_degree": 539,
+  "cks_peak_over_kappa": 2.4879780533801243,
+  "cks_total": 42129.3911681269,
+  "filter_degree": 292,
+  "shortcut_known_norm": 297.10462657608383,
+  "shortcut_optimal_bound": 1410.1257217172497
+ },
+ "1000": {
+  "kappa": 1000,
+  "eta": 1e-06,
+  "ci_n": 7255,
+  "ci_degree": 14509,
+  "ci_peak_over_kappa": 1.758566384221057,
+  "ci_rel_error": 9.986538087430019e-07,
+  "ci_total": 40078930.58956241,
+  "filter_degree": 14510,
+  "shortcut_known_norm": 14855.231328804193,
+  "shortcut_optimal_bound": 70506.28608586249
+ }
+}

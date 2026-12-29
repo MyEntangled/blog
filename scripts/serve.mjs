@@ -22,7 +22,9 @@ const types = new Map([
   [".jpeg", "image/jpeg"],
   [".webp", "image/webp"],
   [".mp4", "video/mp4"],
-  [".webm", "video/webm"]
+  [".webm", "video/webm"],
+  [".woff2", "font/woff2"],
+  [".pdf", "application/pdf"]
 ]);
 
 const server = createServer(async (request, response) => {

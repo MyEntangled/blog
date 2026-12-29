@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "A dependency-light academic blog for quantum computing notes.",
+  "description": "A light academic blog for quantum computing notes, with the QSP field guide as its landing page.",
   "scripts": {
     "build": "node scripts/build.mjs",
     "serve": "node scripts/serve.mjs",
@@ -12,5 +12,9 @@
   },
   "engines": {
     "node": ">=20"
+  },
+  "dependencies": {
+    "katex": "^0.19.1",
+    "marked": "^12.0.2"
   }
 }

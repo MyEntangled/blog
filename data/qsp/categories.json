@@ -1,0 +1,62 @@
+[
+  {
+    "id": "edges",
+    "title": "Features near the endpoints ±1",
+    "short": "Near the endpoints",
+    "idea": "A polynomial of fixed degree can be much steeper near $x=\\pm1$ than in the middle of $[-1,1]$. If the sharp feature of a problem lies at an endpoint, a degree of order $1/\\sqrt{\\delta}$ is enough, where $\\delta$ is the width of the feature. In the middle, it would be $1/\\delta$. The techniques in this group are different uses of this effect."
+  },
+  {
+    "id": "square-roots",
+    "title": "Spectral amplification and normalization",
+    "short": "Spectral amplification",
+    "idea": "Low energies are hard to resolve, because they lie close together compared with the normalization factor $\\lambda$ of the block encoding. There are two remedies. Spectral amplification replaces the Hamiltonian by a square root, in which the low energies are farther apart. Alternatively, the normalization factor itself can be lowered."
+  },
+  {
+    "id": "constraints",
+    "title": "Parity and access model",
+    "short": "Parity and access",
+    "idea": "In standard QSVT, the polynomial must be even or odd, and in the $W_x$ convention its absolute value is 1 at $x=\\pm1$. These pages describe how to treat targets that do not satisfy these conditions. With controlled access to a unitary in place of a block encoding, the parity condition disappears."
+  },
+  {
+    "id": "easier-targets",
+    "title": "Easier target functions",
+    "short": "Easier targets",
+    "idea": "A target function can often be replaced by one that is easier to approximate. A jump can be smoothed, the values can be left open where there are no eigenvalues, and for linear systems a filter can take the place of $1/x$."
+  },
+  {
+    "id": "splitting",
+    "title": "Splitting the domain",
+    "short": "Splitting the domain",
+    "idea": "Some functions are easy on one part of $[-1,1]$ and hard on another. If the interval is split into pieces, each piece needs only the degree and the amplification that match its own scale. For matrix inversion, this lowers the cost from about $\\kappa^2$ to nearly $\\kappa$."
+  },
+  {
+    "id": "beyond",
+    "title": "Beyond polynomials of one Hermitian matrix",
+    "short": "Beyond polynomials",
+    "idea": "Some targets are better written as integrals, sums of exponentials or rational functions, whose parts are applied separately. Matrices with complex eigenvalues need polynomials that are adapted to a region of the complex plane."
+  },
+  {
+    "id": "construction",
+    "title": "Construction and composition",
+    "short": "Construction and composition",
+    "idea": "These pages describe how to obtain the polynomial: by truncation of a series, in closed form, by numerical optimization, or by composition of simpler polynomials. The methods differ in the constant factor of the degree and in the maximum of $|P|$."
+  },
+  {
+    "id": "phases",
+    "title": "Phase factors",
+    "short": "Phase factors",
+    "idea": "For most polynomials, the phase factors can now be computed in double precision. The computation is easier for smooth targets that are scaled slightly below 1. Sharp steps and $1/x$ for a large condition number are known hard cases."
+  },
+  {
+    "id": "randomization",
+    "title": "Randomization and parallelization",
+    "short": "Randomization",
+    "idea": "These methods make the circuits shorter and need more runs in return. The polynomial or its terms are drawn at random, or the polynomial is distributed over several copies of the state."
+  },
+  {
+    "id": "open",
+    "title": "Approximation theory and symmetry",
+    "short": "Approximation and symmetry",
+    "idea": "Five of the suggestions come from approximation theory, and two use the symmetry of the Hamiltonian."
+  }
+]

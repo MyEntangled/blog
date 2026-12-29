@@ -1,0 +1,22 @@
+% QSVT circuit of degree d, and the implementation of its phase rotations with one additional qubit.
+\documentclass[border={0pt 4pt}]{standalone}
+\input{style}
+\begin{document}
+\begin{minipage}{\figurewidth}
+\centering
+\begin{quantikz}
+  \lstick{$\ket{0^m}$} & \qwbundle{m} & \gate[2,style=query]{U} & \gate[style=rotation]{\phi_1} & \gate[2,style=query]{U^\dagger} & \gate[style=rotation]{\phi_2} & \ \cdots\ & \gate[2,style=query]{U^{(\dagger)}} & \gate[style=rotation]{\phi_d} & \meter{} &[-0.35cm] \setwiretype{n} \rstick{$0^m$} \\
+  \lstick{$\ket{\psi}$} & \qwbundle{n} & & & & & \ \cdots\ & & & & \rstick{$\propto P(A/\lambda)\ket{\psi}$}
+\end{quantikz}
+
+\vspace{18pt}
+\begin{quantikz}
+  & \qwbundle{m} & \gate[style=rotation]{\phi_j} &
+\end{quantikz}
+\ $=\ e^{i\phi_j(2\Pi-I)}\ =$\quad
+\begin{quantikz}
+  \lstick{$\ket{0}$} & & \targ{} & \gate[style=rotation]{e^{-i\phi_j Z}} & \targ{} & \rstick{$\ket{0}$} \\
+  & \qwbundle{m} & \octrl{-1} & & \octrl{-1} &
+\end{quantikz}
+\end{minipage}
+\end{document}

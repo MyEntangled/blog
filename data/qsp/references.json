@@ -1,0 +1,632 @@
+{
+ "alase2025": {
+  "a": "A. Alase",
+  "t": "Quantum signal processing without angle finding",
+  "v": "2025",
+  "u": "https://arxiv.org/abs/2501.07002",
+  "id": "arXiv:2501.07002"
+ },
+ "alexis2024": {
+  "a": "M. Alexis, L. Lin, G. Mnatsakanyan, C. Thiele, J. Wang",
+  "t": "Infinite quantum signal processing for arbitrary Szegő functions",
+  "v": "2024",
+  "u": "https://arxiv.org/abs/2407.05634",
+  "id": "arXiv:2407.05634"
+ },
+ "ambainis2012": {
+  "a": "A. Ambainis",
+  "t": "Variable time amplitude amplification and a faster quantum algorithm for solving systems of linear equations",
+  "v": "STACS 2012",
+  "u": "https://arxiv.org/abs/1010.4458",
+  "id": "arXiv:1010.4458"
+ },
+ "anchildslin2026": {
+  "a": "D. An, A. M. Childs, L. Lin",
+  "t": "Quantum algorithm for linear non-unitary dynamics with near-optimal dependence on all parameters",
+  "v": "Commun. Math. Phys. 407, 19 (2026)",
+  "u": "https://arxiv.org/abs/2312.03916",
+  "id": "arXiv:2312.03916"
+ },
+ "anliulin2023": {
+  "a": "D. An, J.-P. Liu, L. Lin",
+  "t": "Linear combination of Hamiltonian simulation for nonunitary dynamics with optimal state preparation cost",
+  "v": "Phys. Rev. Lett. 131, 150603 (2023)",
+  "u": "https://arxiv.org/abs/2303.01029",
+  "id": "arXiv:2303.01029"
+ },
+ "apers2019": {
+  "a": "S. Apers, A. Sarlette",
+  "t": "Quantum fast-forwarding: Markov chains and graph property testing",
+  "v": "Quantum Inf. Comput. 19, 181 (2019)",
+  "u": "https://arxiv.org/abs/1804.02321",
+  "id": "arXiv:1804.02321"
+ },
+ "berntson2025comp": {
+  "a": "B. K. Berntson, C. Sünderhauf",
+  "t": "Complementary polynomials in quantum signal processing",
+  "v": "Commun. Math. Phys. 406, 161 (2025)",
+  "u": "https://arxiv.org/abs/2406.04246",
+  "id": "arXiv:2406.04246"
+ },
+ "berntson2025exact": {
+  "a": "B. K. Berntson, C. Sünderhauf",
+  "t": "Two exact quantum signal processing results",
+  "v": "2025",
+  "u": "https://arxiv.org/abs/2505.10710",
+  "id": "arXiv:2505.10710"
+ },
+ "berry2024gqsp": {
+  "a": "D. W. Berry, D. Motlagh, G. Pantaleoni, N. Wiebe",
+  "t": "Doubling efficiency of Hamiltonian simulation via generalized quantum signal processing",
+  "v": "2024",
+  "u": "https://arxiv.org/abs/2401.10321",
+  "id": "arXiv:2401.10321"
+ },
+ "berry2025windows": {
+  "a": "D. W. Berry, Y. Tong, et al.",
+  "t": "Rapid initial-state preparation for the quantum simulation of strongly correlated molecules",
+  "v": "PRX Quantum 6, 020327 (2025)",
+  "u": "https://arxiv.org/abs/2409.11748",
+  "id": "arXiv:2409.11748"
+ },
+ "cgj2019": {
+  "a": "S. Chakraborty, A. Gilyén, S. Jeffery",
+  "t": "The power of block-encoded matrix powers: improved regression techniques via faster Hamiltonian simulation",
+  "v": "ICALP 2019",
+  "u": "https://arxiv.org/abs/1804.01973",
+  "id": "arXiv:1804.01973"
+ },
+ "chao2020": {
+  "a": "R. Chao, D. Ding, A. Gilyén, C. Huang, M. Szegedy",
+  "t": "Finding angles for quantum signal processing with machine precision",
+  "v": "2020",
+  "u": "https://arxiv.org/abs/2003.02831",
+  "id": "arXiv:2003.02831"
+ },
+ "cks2017": {
+  "a": "A. M. Childs, R. Kothari, R. D. Somma",
+  "t": "Quantum algorithm for systems of linear equations with exponentially improved dependence on precision",
+  "v": "SIAM J. Comput. 46, 1920 (2017)",
+  "u": "https://arxiv.org/abs/1511.02306",
+  "id": "arXiv:1511.02306"
+ },
+ "chowdhury2017": {
+  "a": "A. N. Chowdhury, R. D. Somma",
+  "t": "Quantum algorithms for Gibbs sampling and hitting-time estimation",
+  "v": "Quantum Inf. Comput. 17 (2017)",
+  "u": "https://arxiv.org/abs/1603.02940",
+  "id": "arXiv:1603.02940"
+ },
+ "dong2026minimax": {
+  "a": "Y. Dong, J. B. Larsen, L. Lin, R. Sarkar",
+  "t": "Constrained minimax approximation for quantum signal processing",
+  "v": "2026",
+  "u": "https://arxiv.org/abs/2608.30937",
+  "id": "arXiv:2608.30937"
+ },
+ "dong2024infinite": {
+  "a": "Y. Dong, L. Lin, H. Ni, J. Wang",
+  "t": "Infinite quantum signal processing",
+  "v": "Quantum 8, 1558 (2024)",
+  "u": "https://arxiv.org/abs/2209.10162",
+  "id": "arXiv:2209.10162"
+ },
+ "dong2024robust": {
+  "a": "Y. Dong, L. Lin, H. Ni, J. Wang",
+  "t": "Robust iterative method for symmetric quantum signal processing in all parameter regimes",
+  "v": "SIAM J. Sci. Comput. 46, A2951 (2024)",
+  "u": "https://arxiv.org/abs/2307.12468",
+  "id": "arXiv:2307.12468"
+ },
+ "dlt2022": {
+  "a": "Y. Dong, L. Lin, Y. Tong",
+  "t": "Ground-state preparation and energy estimation on early fault-tolerant quantum computers via quantum eigenvalue transformation of unitary matrices",
+  "v": "PRX Quantum 3, 040305 (2022)",
+  "u": "https://arxiv.org/abs/2204.05955",
+  "id": "arXiv:2204.05955"
+ },
+ "dong2021": {
+  "a": "Y. Dong, X. Meng, K. B. Whaley, L. Lin",
+  "t": "Efficient phase-factor evaluation in quantum signal processing",
+  "v": "Phys. Rev. A 103, 042419 (2021)",
+  "u": "https://arxiv.org/abs/2002.11649",
+  "id": "arXiv:2002.11649"
+ },
+ "ey2007": {
+  "a": "A. Eremenko, P. Yuditskii",
+  "t": "Uniform approximation of sgn(x) by polynomials and entire functions",
+  "v": "J. Anal. Math. 101, 313 (2007)",
+  "u": "https://arxiv.org/abs/math/0604324",
+  "id": "arXiv:math/0604324"
+ },
+ "ey2010": {
+  "a": "A. Eremenko, P. Yuditskii",
+  "t": "Polynomials of the best uniform approximation to sgn(x) on two intervals",
+  "v": "2010",
+  "u": "https://arxiv.org/abs/1008.3765",
+  "id": "arXiv:1008.3765"
+ },
+ "gslw2019": {
+  "a": "A. Gilyén, Y. Su, G. H. Low, N. Wiebe",
+  "t": "Quantum singular value transformation and beyond: exponential improvements for quantum matrix arithmetics",
+  "v": "STOC 2019",
+  "u": "https://arxiv.org/abs/1806.01838",
+  "id": "arXiv:1806.01838"
+ },
+ "gks2021": {
+  "a": "S. Gribling, I. Kerenidis, D. Szilágyi",
+  "t": "Improving quantum linear system solvers via a gradient descent perspective",
+  "v": "2021",
+  "u": "https://arxiv.org/abs/2109.04248",
+  "id": "arXiv:2109.04248"
+ },
+ "haah2019": {
+  "a": "J. Haah",
+  "t": "Product decomposition of periodic functions in quantum signal processing",
+  "v": "Quantum 3, 190 (2019)",
+  "u": "https://arxiv.org/abs/1806.10236",
+  "id": "arXiv:1806.10236"
+ },
+ "ito2026": {
+  "a": "Y. Ito, H. Mori, K. Sakamoto, K. Fujii",
+  "t": "Polynomial time constructive decision algorithm for multivariable quantum signal processing",
+  "v": "Quantum (2026)",
+  "u": "https://quantum-journal.org/papers/q-2026-05-12-2102/pdf/",
+  "id": "journal PDF"
+ },
+ "jia2026": {
+  "a": "Z. Jia, S. Liu, Y. Dong",
+  "t": "Programmable signal design for quantum phase estimation via quantum signal processing",
+  "v": "2026",
+  "u": "https://arxiv.org/abs/2604.01205",
+  "id": "arXiv:2604.01205"
+ },
+ "king2025": {
+  "a": "R. King, G. H. Low, R. Babbush, R. D. Somma, N. C. Rubin",
+  "t": "Quantum simulation with sum-of-squares spectral amplification",
+  "v": "Phys. Rev. Lett. (2025)",
+  "u": "https://arxiv.org/abs/2505.01528",
+  "id": "arXiv:2505.01528"
+ },
+ "kirby2023": {
+  "a": "W. Kirby, M. Motta, A. Mezzacapo",
+  "t": "Exact and efficient Lanczos method on a quantum computer",
+  "v": "Quantum 7, 1018 (2023)",
+  "u": "https://arxiv.org/abs/2208.00567",
+  "id": "arXiv:2208.00567"
+ },
+ "laneve2025": {
+  "a": "L. Laneve, S. Wolf",
+  "t": "On multivariate polynomials achievable with quantum signal processing",
+  "v": "Quantum 9, 1641 (2025)",
+  "u": "https://arxiv.org/abs/2407.20823",
+  "id": "arXiv:2407.20823"
+ },
+ "lee2022": {
+  "a": "E. Lee, J.-W. Lee, J.-S. No, Y.-S. Kim",
+  "t": "Minimax approximation of sign function by composite polynomial for homomorphic comparison",
+  "v": "IEEE Trans. Dependable Secure Comput. 19, 3711 (2022)",
+  "u": "https://eprint.iacr.org/2020/834",
+  "id": "ePrint 2020/834"
+ },
+ "lin2025icm": {
+  "a": "L. Lin",
+  "t": "Mathematical and numerical analysis of quantum signal processing (for the ICM 2026)",
+  "v": "2025",
+  "u": "https://arxiv.org/abs/2510.00443",
+  "id": "arXiv:2510.00443"
+ },
+ "lintong2020filter": {
+  "a": "L. Lin, Y. Tong",
+  "t": "Optimal polynomial based quantum eigenstate filtering with application to solving quantum linear systems",
+  "v": "Quantum 4, 361 (2020)",
+  "u": "https://arxiv.org/abs/1910.14596",
+  "id": "arXiv:1910.14596"
+ },
+ "lintong2020ground": {
+  "a": "L. Lin, Y. Tong",
+  "t": "Near-optimal ground state preparation",
+  "v": "Quantum 4, 372 (2020)",
+  "u": "https://arxiv.org/abs/2002.12508",
+  "id": "arXiv:2002.12508"
+ },
+ "loaiza2023": {
+  "a": "I. Loaiza, A. F. Izmaylov",
+  "t": "Block-invariant symmetry shift: preprocessing technique for second-quantized Hamiltonians to improve their decompositions to linear combination of unitaries",
+  "v": "J. Chem. Theory Comput. 19, 8201 (2023)",
+  "u": "https://arxiv.org/abs/2304.13772",
+  "id": "arXiv:2304.13772"
+ },
+ "lowchuang2017prl": {
+  "a": "G. H. Low, I. L. Chuang",
+  "t": "Optimal Hamiltonian simulation by quantum signal processing",
+  "v": "Phys. Rev. Lett. 118, 010501 (2017)",
+  "u": "https://arxiv.org/abs/1606.02685",
+  "id": "arXiv:1606.02685"
+ },
+ "lowchuang2017usa": {
+  "a": "G. H. Low, I. L. Chuang",
+  "t": "Hamiltonian simulation by uniform spectral amplification",
+  "v": "2017",
+  "u": "https://arxiv.org/abs/1707.05391",
+  "id": "arXiv:1707.05391"
+ },
+ "low2025": {
+  "a": "G. H. Low, R. King, D. W. Berry, et al.",
+  "t": "Fast quantum simulation of electronic structure by spectrum amplification",
+  "v": "Phys. Rev. X 15, 041016 (2025)",
+  "u": "https://arxiv.org/abs/2502.15882",
+  "id": "arXiv:2502.15882"
+ },
+ "lowsu2024": {
+  "a": "G. H. Low, Y. Su",
+  "t": "Quantum eigenvalue processing",
+  "v": "FOCS 2024",
+  "u": "https://arxiv.org/abs/2401.06240",
+  "id": "arXiv:2401.06240"
+ },
+ "lowsu2026": {
+  "a": "G. H. Low, Y. Su",
+  "t": "Quantum linear system algorithm with optimal queries to initial state preparation",
+  "v": "Quantum 10, 2041 (2026)",
+  "u": "https://arxiv.org/abs/2410.18178",
+  "id": "arXiv:2410.18178"
+ },
+ "martynrall2025": {
+  "a": "J. M. Martyn, P. Rall",
+  "t": "Halving the cost of quantum algorithms with randomization",
+  "v": "npj Quantum Inf. 11, 47 (2025)",
+  "u": "https://arxiv.org/abs/2409.03744",
+  "id": "arXiv:2409.03744"
+ },
+ "martyn2025parallel": {
+  "a": "J. M. Martyn, Z. M. Rossi, K. Z. Cheng, Y. Liu, I. L. Chuang",
+  "t": "Parallel quantum signal processing via polynomial factorization",
+  "v": "Quantum 9, 1834 (2025)",
+  "u": "https://arxiv.org/abs/2409.19043",
+  "id": "arXiv:2409.19043"
+ },
+ "martyn2021": {
+  "a": "J. M. Martyn, Z. M. Rossi, A. K. Tan, I. L. Chuang",
+  "t": "Grand unification of quantum algorithms",
+  "v": "PRX Quantum 2, 040203 (2021)",
+  "u": "https://arxiv.org/abs/2105.02859",
+  "id": "arXiv:2105.02859"
+ },
+ "mizuta2024": {
+  "a": "K. Mizuta, K. Fujii",
+  "t": "Recursive quantum eigenvalue and singular-value transformation",
+  "v": "Phys. Rev. Research 6, L012007 (2024)",
+  "u": "https://arxiv.org/abs/2304.13330",
+  "id": "arXiv:2304.13330"
+ },
+ "motlagh2024": {
+  "a": "D. Motlagh, N. Wiebe",
+  "t": "Generalized quantum signal processing",
+  "v": "PRX Quantum 5, 020368 (2024)",
+  "u": "https://arxiv.org/abs/2308.01501",
+  "id": "arXiv:2308.01501"
+ },
+ "aaa2018": {
+  "a": "Y. Nakatsukasa, O. Sète, L. N. Trefethen",
+  "t": "The AAA algorithm for rational approximation",
+  "v": "SIAM J. Sci. Comput. 40, A1494 (2018)",
+  "u": "https://arxiv.org/abs/1612.00337",
+  "id": "arXiv:1612.00337"
+ },
+ "aaalawson2020": {
+  "a": "Y. Nakatsukasa, L. N. Trefethen",
+  "t": "An algorithm for real and complex rational minimax approximation",
+  "v": "SIAM J. Sci. Comput. (2020)",
+  "u": "https://people.maths.ox.ac.uk/trefethen/AAA-lawson.pdf",
+  "id": "PDF"
+ },
+ "niying2024": {
+  "a": "H. Ni, L. Ying",
+  "t": "Fast phase factor finding for quantum signal processing",
+  "v": "2024",
+  "u": "https://arxiv.org/abs/2410.06409",
+  "id": "arXiv:2410.06409"
+ },
+ "ni2025": {
+  "a": "H. Ni, R. Sarkar, L. Ying, L. Lin",
+  "t": "Inverse nonlinear fast Fourier transform on SU(2) with applications to quantum signal processing",
+  "v": "2025",
+  "u": "https://arxiv.org/abs/2505.12615",
+  "id": "arXiv:2505.12615"
+ },
+ "obrien2025": {
+  "a": "O. O’Brien, C. Sünderhauf",
+  "t": "Quantum state preparation via piecewise QSVT",
+  "v": "Quantum (2025)",
+  "u": "https://arxiv.org/abs/2409.07332",
+  "id": "arXiv:2409.07332"
+ },
+ "orsucci2021": {
+  "a": "D. Orsucci, V. Dunjko",
+  "t": "On solving classes of positive-definite quantum linear systems with quadratically improved runtime in the condition number",
+  "v": "Quantum 5, 573 (2021)",
+  "u": "https://arxiv.org/abs/2101.11868",
+  "id": "arXiv:2101.11868"
+ },
+ "rall2021": {
+  "a": "P. Rall",
+  "t": "Faster coherent quantum algorithms for phase, energy, and amplitude estimation",
+  "v": "Quantum 5, 566 (2021)",
+  "u": "https://arxiv.org/abs/2103.09717",
+  "id": "arXiv:2103.09717"
+ },
+ "rossi2025modular": {
+  "a": "Z. M. Rossi, J. L. Ceroni, I. L. Chuang",
+  "t": "Modular quantum signal processing in many variables",
+  "v": "Quantum 9, 1776 (2025)",
+  "u": "https://arxiv.org/abs/2309.16665",
+  "id": "arXiv:2309.16665"
+ },
+ "rossi2022mqsp": {
+  "a": "Z. M. Rossi, I. L. Chuang",
+  "t": "Multivariable quantum signal processing (M-QSP): prophecies of the two-headed oracle",
+  "v": "Quantum 6, 811 (2022)",
+  "u": "https://arxiv.org/abs/2205.06261",
+  "id": "arXiv:2205.06261"
+ },
+ "rossi2023semantic": {
+  "a": "Z. M. Rossi, I. L. Chuang",
+  "t": "Semantic embedding for quantum algorithms",
+  "v": "J. Math. Phys. (2023)",
+  "u": "https://arxiv.org/abs/2304.14392",
+  "id": "arXiv:2304.14392"
+ },
+ "rule2026": {
+  "a": "E. Rule",
+  "t": "Nearly optimal polynomial approximations for the quantum singular value transform",
+  "v": "2026",
+  "u": "https://arxiv.org/abs/2607.12190",
+  "id": "arXiv:2607.12190"
+ },
+ "sv2014": {
+  "a": "S. Sachdeva, N. K. Vishnoi",
+  "t": "Faster algorithms via approximation theory",
+  "v": "Found. Trends Theor. Comput. Sci. 9, 125 (2014)",
+  "u": "https://arxiv.org/abs/1309.4882",
+  "id": "arXiv:1309.4882"
+ },
+ "sarkar2021": {
+  "a": "R. Sarkar, T. J. Yoder",
+  "t": "Density theorems with applications in quantum signal processing",
+  "v": "2021",
+  "u": "https://arxiv.org/abs/2111.07182",
+  "id": "arXiv:2111.07182"
+ },
+ "skelton2024": {
+  "a": "S. E. Skelton",
+  "t": "Mostly harmless methods for QSP-processing with Laurent polynomials",
+  "v": "IEEE QCE 2024",
+  "u": "https://arxiv.org/abs/2408.04321",
+  "id": "arXiv:2408.04321"
+ },
+ "sommaboixo2013": {
+  "a": "R. D. Somma, S. Boixo",
+  "t": "Spectral gap amplification",
+  "v": "SIAM J. Comput. 42, 593 (2013)",
+  "u": "https://arxiv.org/abs/1110.2494",
+  "id": "arXiv:1110.2494"
+ },
+ "sunderhauf2025": {
+  "a": "C. Sünderhauf, Z. Németh, A. Walayat, A. Patterson, B. K. Berntson",
+  "t": "Matrix inversion polynomials for the quantum singular value transformation",
+  "v": "2025",
+  "u": "https://arxiv.org/abs/2507.15537",
+  "id": "arXiv:2507.15537"
+ },
+ "suresh2026": {
+  "a": "K. Suresh",
+  "t": "Spectrally corrected polynomial approximation for quantum singular value transformation",
+  "v": "2026",
+  "u": "https://arxiv.org/abs/2603.03998",
+  "id": "arXiv:2603.03998"
+ },
+ "markovsurvey2021": {
+  "a": "S. Kalmykov, B. Nagy, V. Totik",
+  "t": "Bernstein- and Markov-type inequalities",
+  "v": "2021",
+  "u": "https://arxiv.org/abs/2104.02348",
+  "id": "arXiv:2104.02348"
+ },
+ "tangtian2023": {
+  "a": "E. Tang, K. Tian",
+  "t": "A CS guide to the quantum singular value transformation",
+  "v": "2023",
+  "u": "https://arxiv.org/abs/2302.14324",
+  "id": "arXiv:2302.14324"
+ },
+ "tosta2024": {
+  "a": "A. Tosta, T. de Lima Silva, G. Camilo, L. Aolita",
+  "t": "Randomized semi-quantum matrix processing",
+  "v": "npj Quantum Inf. 10, 93 (2024)",
+  "u": "https://arxiv.org/abs/2307.11824",
+  "id": "arXiv:2307.11824"
+ },
+ "trefethen": {
+  "a": "L. N. Trefethen",
+  "t": "Approximation Theory and Approximation Practice",
+  "v": "SIAM (2013; extended edition 2020)",
+  "u": "https://courses.maths.ox.ac.uk/mod/resource/view.php?id=42057",
+  "id": "lecture notes"
+ },
+ "wang2023filter": {
+  "a": "G. Wang, D. S. França, R. Zhang, S. Zhu, P. D. Johnson",
+  "t": "Quantum algorithm for ground state energy estimation using circuit depth with exponentially improved dependence on precision",
+  "v": "Quantum 7, 1167 (2023)",
+  "u": "https://arxiv.org/abs/2209.06811",
+  "id": "arXiv:2209.06811"
+ },
+ "wangdonglin2022": {
+  "a": "J. Wang, Y. Dong, L. Lin",
+  "t": "On the energy landscape of symmetric quantum signal processing",
+  "v": "Quantum 6, 850 (2022)",
+  "u": "https://arxiv.org/abs/2110.04993",
+  "id": "arXiv:2110.04993"
+ },
+ "wangmcardle2024": {
+  "a": "S. Wang, S. McArdle, M. Berta",
+  "t": "Qubit-efficient randomized quantum algorithms for linear algebra",
+  "v": "PRX Quantum 5, 020324 (2024)",
+  "u": "https://arxiv.org/abs/2302.01873",
+  "id": "arXiv:2302.01873"
+ },
+ "wang2025rqsvt": {
+  "a": "X. Wang, Y. Zhang, S. Hazra, T. Li, C. Shao, S. Chakraborty",
+  "t": "Randomized quantum singular value transformation",
+  "v": "2025",
+  "u": "https://arxiv.org/abs/2510.06851",
+  "id": "arXiv:2510.06851"
+ },
+ "wang2023qpp": {
+  "a": "Y. Wang, L. Zhang, Z. Yu, X. Wang",
+  "t": "Quantum phase processing and its applications in estimating phase and entropies",
+  "v": "Phys. Rev. A 108, 062413 (2023)",
+  "u": "https://arxiv.org/abs/2209.14278",
+  "id": "arXiv:2209.14278"
+ },
+ "weisse2006": {
+  "a": "A. Weiße, G. Wellein, A. Alvermann, H. Fehske",
+  "t": "The kernel polynomial method",
+  "v": "Rev. Mod. Phys. 78, 275 (2006)",
+  "u": "https://arxiv.org/abs/cond-mat/0504627",
+  "id": "arXiv:cond-mat/0504627"
+ },
+ "qpefilter2025": {
+  "a": "R. Sakuma, K. Wada, S. Kanno, et al.",
+  "t": "Quantum-phase-estimation-based filtering: performance analysis and application to low-energy spectral calculations",
+  "v": "2025",
+  "u": "https://arxiv.org/abs/2507.01361",
+  "id": "arXiv:2507.01361"
+ },
+ "yamamoto2024": {
+  "a": "S. Yamamoto, N. Yoshioka",
+  "t": "Robust angle finding for generalized quantum signal processing",
+  "v": "2024",
+  "u": "https://arxiv.org/abs/2402.03016",
+  "id": "arXiv:2402.03016"
+ },
+ "ying2022": {
+  "a": "L. Ying",
+  "t": "Stable factorization for phase factors of quantum signal processing",
+  "v": "Quantum 6, 842 (2022)",
+  "u": "https://quantum-journal.org/papers/q-2022-10-20-842/pdf/",
+  "id": "journal PDF"
+ },
+ "yoder2014": {
+  "a": "T. J. Yoder, G. H. Low, I. L. Chuang",
+  "t": "Fixed-point quantum search with an optimal number of queries",
+  "v": "Phys. Rev. Lett. 113, 210501 (2014)",
+  "u": "https://arxiv.org/abs/1409.3305",
+  "id": "arXiv:1409.3305"
+ },
+ "zlokapa2024": {
+  "a": "A. Zlokapa, R. D. Somma",
+  "t": "Hamiltonian simulation for low-energy states with optimal time dependence",
+  "v": "Quantum 8, 1449 (2024)",
+  "u": "https://arxiv.org/abs/2404.03644",
+  "id": "arXiv:2404.03644"
+ },
+ "costa2019": {
+  "a": "P. C. S. Costa, S. Jordan, A. Ostrander",
+  "t": "Quantum algorithm for simulating the wave equation",
+  "v": "Phys. Rev. A 99, 012323 (2019)",
+  "u": "https://arxiv.org/abs/1711.05394",
+  "id": "arXiv:1711.05394"
+ },
+ "roggero2020": {
+  "a": "A. Roggero",
+  "t": "Spectral density estimation with the Gaussian integral transform",
+  "v": "2020",
+  "u": "https://arxiv.org/abs/2004.04889",
+  "id": "arXiv:2004.04889"
+ },
+ "ehlichzeller1964": {
+  "a": "H. Ehlich, K. Zeller",
+  "t": "Schwankung von Polynomen zwischen Gitterpunkten",
+  "v": "Math. Z. 86, 41–44 (1964)",
+  "u": "https://doi.org/10.1007/BF01111276",
+  "id": "doi:10.1007/BF01111276"
+ },
+ "qsppack": {
+  "a": "QSPPACK developers",
+  "t": "QSPPACK documentation: solving linear systems",
+  "v": "online documentation",
+  "u": "https://qsppack.readthedocs.io/en/latest/examples/linear_systems.html",
+  "id": "qsppack.readthedocs.io"
+ },
+ "sunderhauf2023gqsvt": {
+  "a": "C. Sünderhauf",
+  "t": "Generalized quantum singular value transformation",
+  "v": "2023",
+  "u": "https://arxiv.org/abs/2312.00723",
+  "id": "arXiv:2312.00723"
+ },
+ "taylor1968": {
+  "a": "G. D. Taylor",
+  "t": "On approximation by polynomials having restricted ranges",
+  "v": "SIAM J. Numer. Anal. 5 (1968)",
+  "u": "https://doi.org/10.1137/0705022",
+  "id": "doi:10.1137/0705022"
+ },
+ "montanaro2024": {
+  "a": "A. Montanaro, C. Shao",
+  "t": "Quantum and classical query complexities of functions of matrices",
+  "v": "STOC 2024",
+  "u": "https://arxiv.org/abs/2311.06999",
+  "id": "arXiv:2311.06999"
+ },
+ "dalzell2024": {
+  "a": "A. M. Dalzell",
+  "t": "A shortcut to an optimal quantum linear system solver",
+  "v": "2024",
+  "u": "https://arxiv.org/abs/2406.12086",
+  "id": "arXiv:2406.12086"
+ },
+ "costa2022": {
+  "a": "P. C. S. Costa, D. An, Y. R. Sanders, Y. Su, R. Babbush, D. W. Berry",
+  "t": "Optimal scaling quantum linear-systems solver via discrete adiabatic theorem",
+  "v": "PRX Quantum 3, 040303 (2022)",
+  "u": "https://arxiv.org/abs/2111.08152",
+  "id": "arXiv:2111.08152"
+ },
+ "costa2026": {
+  "a": "P. C. S. Costa, A. M. Dalzell, D. An, D. W. Berry",
+  "t": "Constant factor analysis of optimal quantum linear solvers in practice",
+  "v": "2026",
+  "u": "https://arxiv.org/abs/2604.22185",
+  "id": "arXiv:2604.22185"
+ },
+ "gu2021": {
+  "a": "S. Gu, R. D. Somma, B. Şahinoğlu",
+  "t": "Fast-forwarding quantum evolution",
+  "v": "Quantum 5, 577 (2021)",
+  "u": "https://arxiv.org/abs/2105.07304",
+  "id": "arXiv:2105.07304"
+ },
+ "aggarwal2022": {
+  "a": "A. Aggarwal, J. Alman",
+  "t": "Optimal-degree polynomial approximations for exponentials and Gaussian kernel density estimation",
+  "v": "CCC 2022",
+  "u": "https://arxiv.org/abs/2205.06249",
+  "id": "arXiv:2205.06249"
+ },
+ "joven2025": {
+  "a": "K. J. Joven, E. R. Das, J. Bierman, A. Majumdar, M. H. Heris, Y. Liu",
+  "t": "Scalable quantum computational science: a perspective from block-encodings and polynomial transformations",
+  "v": "2025",
+  "u": "https://arxiv.org/abs/2511.16738",
+  "id": "arXiv:2511.16738"
+ },
+ "hhl2009": {
+  "a": "A. W. Harrow, A. Hassidim, S. Lloyd",
+  "t": "Quantum algorithm for linear systems of equations",
+  "v": "Phys. Rev. Lett. 103, 150502 (2009)",
+  "u": "https://arxiv.org/abs/0811.3171",
+  "id": "arXiv:0811.3171"
+ }
+}

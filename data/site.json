@@ -8,10 +8,13 @@
   "repo": "https://github.com/MyEntangled/blog",
   "accent": "#2f6f73",
   "nav": [
+    { "label": "QSP guide", "href": "/" },
     { "label": "Posts", "href": "/posts/" },
-    { "label": "CV", "href": "/cv/" },
-    { "label": "Publications", "href": "/publications/" },
     { "label": "Search", "href": "/search/" },
     { "label": "About", "href": "/about/" }
-  ]
+  ],
+  "redirects": {
+    "/cv/": "/about/#cv",
+    "/publications/": "/about/#publications"
+  }
 }

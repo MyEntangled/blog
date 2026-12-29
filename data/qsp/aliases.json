@@ -1,0 +1,14 @@
+{
+  "spectral-gap-amplification": { "page": "sum-of-squares-amplification", "anchor": "frustration-free", "label": "spectral gap amplification" },
+  "gqsp": { "page": "polynomials-of-a-unitary", "anchor": "generalized-qsp", "label": "generalized QSP" },
+  "qet-u": { "page": "polynomials-of-a-unitary", "anchor": "qet-u", "label": "QET-U" },
+  "laurent-phase-processing": { "page": "polynomials-of-a-unitary", "anchor": "laurent-polynomials", "label": "Laurent polynomials and phase processing" },
+  "known-eigenvalues": { "page": "free-regions", "anchor": "known-eigenvalues", "label": "known eigenvalues" },
+  "maximal-slope": { "page": "phase-estimation-windows", "anchor": "maximal-slope", "label": "maximal slope" },
+  "recursive-qsvt": { "page": "composing-polynomials", "anchor": "recursive-qsvt", "label": "recursive QSVT" },
+  "semantic-embedding": { "page": "composing-polynomials", "anchor": "semantic-embedding", "label": "semantic embedding" },
+  "multivariable-qsp": { "page": "composing-polynomials", "anchor": "several-variables", "label": "multivariable QSP" },
+  "infinite-qsp": { "page": "margins-and-symmetry", "anchor": "smooth-targets", "label": "smooth targets and infinite QSP" },
+  "complementary-polynomials": { "page": "phase-algorithms", "anchor": "complementary-polynomials", "label": "complementary polynomials" },
+  "randomized-block-encodings": { "page": "random-chebyshev-sampling", "anchor": "without-a-block-encoding", "label": "randomized QSVT without a block encoding" }
+}

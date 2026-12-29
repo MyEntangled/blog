@@ -1,0 +1,12 @@
+% Circuit of generalized QSP with d controlled applications of U.
+\documentclass[border={0pt 4pt}]{standalone}
+\input{style}
+\begin{document}
+\begin{minipage}{\figurewidth}
+\centering
+\begin{quantikz}
+  \lstick{$\ket{0}$} & \gate[style=rotation]{R(\theta_0,\phi_0,\lambda)} & \octrl{1} & \gate[style=rotation]{R(\theta_1,\phi_1)} & \ \cdots\ & \octrl{1} & \gate[style=rotation]{R(\theta_d,\phi_d)} & \meter{} &[-0.35cm] \setwiretype{n} \rstick{$0$} \\
+  \lstick{$\ket{\psi}$} & \qwbundle{n} & \gate[style=query]{U} & & \ \cdots\ & \gate[style=query]{U} & & & \rstick{$\propto P(U)\ket{\psi}$}
+\end{quantikz}
+\end{minipage}
+\end{document}

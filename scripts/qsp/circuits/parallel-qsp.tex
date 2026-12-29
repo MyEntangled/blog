@@ -1,0 +1,21 @@
+% Sequential and parallel QSP.
+\documentclass[border={0pt 4pt}]{standalone}
+\input{style}
+\begin{document}
+\begin{minipage}{\figurewidth}
+\centering
+\begin{tabular}{@{}c@{\hspace{34pt}}c@{}}
+  One register, query depth $O(d)$ & $k$ registers, query depth $O(d/k)$ \\[8pt]
+  \begin{quantikz}
+    \lstick{$\rho$} & \qwbundle{} & \gate[style=query]{\begin{array}{c} P \\ \text{\footnotesize degree } d \end{array}} & \meter{}
+  \end{quantikz}
+  &
+  \begin{quantikz}
+    \lstick{$\rho$} & \qwbundle{} & \gate[style=query]{P_1} & \gate[4,style=other]{\begin{array}{c}\text{generalized}\\ \text{swap test}\end{array}} & \meter{} \\
+    \lstick{$\rho$} & \qwbundle{} & \gate[style=query]{P_2} & & \meter{} \\
+    \setwiretype{n} & & \vdots & & \vdots \\
+    \lstick{$\rho$} & \qwbundle{} & \gate[style=query]{P_k} & & \meter{}
+  \end{quantikz}
+\end{tabular}
+\end{minipage}
+\end{document}

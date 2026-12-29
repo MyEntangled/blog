@@ -1,0 +1,1903 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="489.6pt" height="208.8pt" viewBox="0 0 489.6 208.8" xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:c2pa="http://c2pa.org/manifest">
+ <metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpjNjU1YjhmMS1iNjlkLTQwMzAtYWMwNS0wNGFjZDY3ODM0NWEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaHNzEzS4xJiVhCUjZYdX6MgAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDowYjE1ZGUyMi0xYmI1LTQxNjgtYWNmYS1iMzY4MjdmNGZjYTdscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoBB29pDukGMli4OUECIg8KwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggm2OrWCdV+ztn1K/k0EJfH+Rmon4heKMRCeRBcXq/lJikZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaI415bTdNiluH+/5asFu4/4AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIGtWr7X4RW3RFc90H+DhdqDFyXhHSIEWzRoUkkXMNZJWZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GQF5Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmM2NTViOGYxLWI2OWQtNDAzMC1hYzA1LTA0YWNkNjc4MzQ1YS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjNhYzdjMDE4LWQyODItNDkwYi1iMGFmLTZmZWMyODQwMGQwM3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCbY6tYJ1X7O2fUr+TQQl8f5GaifiF4oxEJ5EFxer+UmKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggR2WWKeiZFaCesk4eXRKx4Mg0o4WuA2DVsyJPwv8IhruiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggwwSY8JVPw/JlGjI6b7NpwGYRoV+M7hnsXIq/W1u2X+B0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQA/Pu85llDTr4npsWip8iNZSOQ/hIBgpYpMoSgYWkiszxTTM7TLDD1qcOk6Cls3D861WDFVgDTEU+Ki3V9CxPMA=</c2pa:manifest>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-24T18:18:03.678076</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 208.8 
+L 489.6 208.8 
+L 489.6 0 
+L 0 0 
+z
+" style="fill: #fcfcfb"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 34.43875 164.74 
+L 479.34 164.74 
+L 479.34 27.236 
+L 34.43875 27.236 
+z
+" style="fill: #fcfcfb"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 54.661534 164.74 
+L 54.661534 27.236 
+" clip-path="url(#p46ecb93ff0)" style="fill: none; stroke: #e4e3de; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2">
+      <defs>
+       <path id="m15b7c20760" d="M 0 0 
+L 0 3.5 
+" style="stroke: #52514e; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m15b7c20760" x="54.661534" y="164.74" style="fill: #52514e; stroke: #52514e; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <!-- −1.00 -->
+      <g style="fill: #52514e" transform="translate(44.178878 180.6225) scale(0.095 -0.095)">
+       <defs>
+        <path id="FiraSans-Regular-90e" d="M 397 1882 
+L 397 2374 
+L 2803 2374 
+L 2803 1882 
+L 397 1882 
+z
+" transform="scale(0.015625)"/>
+        <path id="FiraSans-Regular-800" d="M 2067 4282 
+L 2067 0 
+L 1478 0 
+L 1478 3654 
+L 480 3046 
+L 224 3462 
+L 1549 4282 
+L 2067 4282 
+z
+" transform="scale(0.015625)"/>
+        <path id="FiraSans-Regular-873" d="M 762 813 
+Q 954 813 1082 685 
+Q 1210 557 1210 371 
+Q 1210 186 1082 54 
+Q 954 -77 762 -77 
+Q 576 -77 448 54 
+Q 320 186 320 371 
+Q 320 557 448 685 
+Q 576 813 762 813 
+z
+" transform="scale(0.015625)"/>
+        <path id="FiraSans-Regular-7ff" d="M 1786 4346 
+Q 2496 4346 2857 3779 
+Q 3219 3213 3219 2138 
+Q 3219 1062 2857 492 
+Q 2496 -77 1786 -77 
+Q 1075 -77 713 492 
+Q 352 1062 352 2138 
+Q 352 3213 713 3779 
+Q 1075 4346 1786 4346 
+z
+M 1786 3878 
+Q 1370 3878 1168 3468 
+Q 966 3059 966 2138 
+Q 966 1216 1168 803 
+Q 1370 390 1786 390 
+Q 2195 390 2400 803 
+Q 2605 1216 2605 2138 
+Q 2605 3053 2400 3465 
+Q 2195 3878 1786 3878 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#FiraSans-Regular-90e"/>
+       <use xlink:href="#FiraSans-Regular-800" transform="translate(43 0)"/>
+       <use xlink:href="#FiraSans-Regular-873" transform="translate(86.296875 0)"/>
+       <use xlink:href="#FiraSans-Regular-7ff" transform="translate(109.09375 0)"/>
+       <use xlink:href="#FiraSans-Regular-7ff" transform="translate(164.890625 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 105.218494 164.74 
+L 105.218494 27.236 
+" clip-path="url(#p46ecb93ff0)" style="fill: none; stroke: #e4e3de; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m15b7c20760" x="105.218494" y="164.74" style="fill: #52514e; stroke: #52514e; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <!-- −0.75 -->
+      <g style="fill: #52514e" transform="translate(94.635643 180.6225) scale(0.095 -0.095)">
+       <defs>
+        <path id="FiraSans-Regular-806" d="M 2650 4282 
+L 2650 3840 
+L 1050 -64 
+L 512 115 
+L 2054 3802 
+L 160 3802 
+L 160 4282 
+L 2650 4282 
+z
+" transform="scale(0.015625)"/>
+        <path id="FiraSans-Regular-804" d="M 2688 3821 
+L 1018 3821 
+L 1018 2560 
+Q 1344 2726 1702 2726 
+Q 2253 2726 2585 2364 
+Q 2918 2003 2918 1370 
+Q 2918 947 2732 617 
+Q 2547 288 2211 105 
+Q 1875 -77 1434 -77 
+Q 1043 -77 736 60 
+Q 429 198 166 467 
+L 512 806 
+Q 717 602 934 502 
+Q 1152 403 1427 403 
+Q 1837 403 2070 659 
+Q 2304 915 2304 1382 
+Q 2304 1850 2093 2061 
+Q 1882 2272 1523 2272 
+Q 1357 2272 1216 2237 
+Q 1075 2202 915 2125 
+L 454 2125 
+L 454 4282 
+L 2771 4282 
+L 2688 3821 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#FiraSans-Regular-90e"/>
+       <use xlink:href="#FiraSans-Regular-7ff" transform="translate(50 0)"/>
+       <use xlink:href="#FiraSans-Regular-873" transform="translate(105.796875 0)"/>
+       <use xlink:href="#FiraSans-Regular-806" transform="translate(129.796875 0)"/>
+       <use xlink:href="#FiraSans-Regular-804" transform="translate(172.703125 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 155.775455 164.74 
+L 155.775455 27.236 
+" clip-path="url(#p46ecb93ff0)" style="fill: none; stroke: #e4e3de; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m15b7c20760" x="155.775455" y="164.74" style="fill: #52514e; stroke: #52514e; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <!-- −0.50 -->
+      <g style="fill: #52514e" transform="translate(144.532798 180.6225) scale(0.095 -0.095)">
+       <use xlink:href="#FiraSans-Regular-90e"/>
+       <use xlink:href="#FiraSans-Regular-7ff" transform="translate(50 0)"/>
+       <use xlink:href="#FiraSans-Regular-873" transform="translate(105.796875 0)"/>
+       <use xlink:href="#FiraSans-Regular-804" transform="translate(130.796875 0)"/>
+       <use xlink:href="#FiraSans-Regular-7ff" transform="translate(180.890625 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 206.332415 164.74 
+L 206.332415 27.236 
+" clip-path="url(#p46ecb93ff0)" style="fill: none; stroke: #e4e3de; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m15b7c20760" x="206.332415" y="164.74" style="fill: #52514e; stroke: #52514e; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <!-- −0.25 -->
+      <g style="fill: #52514e" transform="translate(195.43636 180.6225) scale(0.095 -0.095)">
+       <defs>
+        <path id="FiraSans-Regular-801" d="M 1459 4346 
+Q 1843 4346 2134 4192 
+Q 2426 4038 2586 3772 
+Q 2746 3507 2746 3174 
+Q 2746 2784 2570 2425 
+Q 2394 2067 2029 1651 
+Q 1664 1235 922 493 
+L 2848 493 
+L 2778 0 
+L 250 0 
+L 250 467 
+Q 1107 1357 1465 1769 
+Q 1824 2182 1977 2489 
+Q 2131 2797 2131 3149 
+Q 2131 3482 1939 3670 
+Q 1747 3859 1427 3859 
+Q 1165 3859 966 3750 
+Q 768 3642 544 3392 
+L 160 3699 
+Q 422 4026 742 4186 
+Q 1062 4346 1459 4346 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#FiraSans-Regular-90e"/>
+       <use xlink:href="#FiraSans-Regular-7ff" transform="translate(50 0)"/>
+       <use xlink:href="#FiraSans-Regular-873" transform="translate(105.796875 0)"/>
+       <use xlink:href="#FiraSans-Regular-801" transform="translate(129.796875 0)"/>
+       <use xlink:href="#FiraSans-Regular-804" transform="translate(179.296875 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 256.889375 164.74 
+L 256.889375 27.236 
+" clip-path="url(#p46ecb93ff0)" style="fill: none; stroke: #e4e3de; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m15b7c20760" x="256.889375" y="164.74" style="fill: #52514e; stroke: #52514e; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <!-- 0.00 -->
+      <g style="fill: #52514e" transform="translate(247.855469 180.6225) scale(0.095 -0.095)">
+       <use xlink:href="#FiraSans-Regular-7ff"/>
+       <use xlink:href="#FiraSans-Regular-873" transform="translate(55.796875 0)"/>
+       <use xlink:href="#FiraSans-Regular-7ff" transform="translate(78.59375 0)"/>
+       <use xlink:href="#FiraSans-Regular-7ff" transform="translate(134.390625 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 307.446335 164.74 
+L 307.446335 27.236 
+" clip-path="url(#p46ecb93ff0)" style="fill: none; stroke: #e4e3de; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m15b7c20760" x="307.446335" y="164.74" style="fill: #52514e; stroke: #52514e; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <!-- 0.25 -->
+      <g style="fill: #52514e" transform="translate(298.925281 180.6225) scale(0.095 -0.095)">
+       <use xlink:href="#FiraSans-Regular-7ff"/>
+       <use xlink:href="#FiraSans-Regular-873" transform="translate(55.796875 0)"/>
+       <use xlink:href="#FiraSans-Regular-801" transform="translate(79.796875 0)"/>
+       <use xlink:href="#FiraSans-Regular-804" transform="translate(129.296875 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_13">
+      <path d="M 358.003295 164.74 
+L 358.003295 27.236 
+" clip-path="url(#p46ecb93ff0)" style="fill: none; stroke: #e4e3de; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#m15b7c20760" x="358.003295" y="164.74" style="fill: #52514e; stroke: #52514e; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <!-- 0.50 -->
+      <g style="fill: #52514e" transform="translate(349.135639 180.6225) scale(0.095 -0.095)">
+       <use xlink:href="#FiraSans-Regular-7ff"/>
+       <use xlink:href="#FiraSans-Regular-873" transform="translate(55.796875 0)"/>
+       <use xlink:href="#FiraSans-Regular-804" transform="translate(80.796875 0)"/>
+       <use xlink:href="#FiraSans-Regular-7ff" transform="translate(130.890625 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_15">
+      <path d="M 408.560256 164.74 
+L 408.560256 27.236 
+" clip-path="url(#p46ecb93ff0)" style="fill: none; stroke: #e4e3de; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#m15b7c20760" x="408.560256" y="164.74" style="fill: #52514e; stroke: #52514e; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <!-- 0.75 -->
+      <g style="fill: #52514e" transform="translate(400.352404 180.6225) scale(0.095 -0.095)">
+       <use xlink:href="#FiraSans-Regular-7ff"/>
+       <use xlink:href="#FiraSans-Regular-873" transform="translate(55.796875 0)"/>
+       <use xlink:href="#FiraSans-Regular-806" transform="translate(79.796875 0)"/>
+       <use xlink:href="#FiraSans-Regular-804" transform="translate(122.703125 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_17">
+      <path d="M 459.117216 164.74 
+L 459.117216 27.236 
+" clip-path="url(#p46ecb93ff0)" style="fill: none; stroke: #e4e3de; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#m15b7c20760" x="459.117216" y="164.74" style="fill: #52514e; stroke: #52514e; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <!-- 1.00 -->
+      <g style="fill: #52514e" transform="translate(450.67706 180.6225) scale(0.095 -0.095)">
+       <use xlink:href="#FiraSans-Regular-800"/>
+       <use xlink:href="#FiraSans-Regular-873" transform="translate(43.296875 0)"/>
+       <use xlink:href="#FiraSans-Regular-7ff" transform="translate(66.09375 0)"/>
+       <use xlink:href="#FiraSans-Regular-7ff" transform="translate(121.890625 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="text_10">
+     <!-- $x$ -->
+     <g style="fill: #52514e" transform="translate(254.609375 196.0225) scale(0.095 -0.095)">
+      <defs>
+       <path id="FiraSans-Italic-2c2" d="M 3155 3373 
+L 1901 1760 
+L 2803 0 
+L 2150 0 
+L 1510 1421 
+L 480 0 
+L -205 0 
+L 1210 1811 
+L 410 3373 
+L 1056 3373 
+L 1594 2125 
+L 2477 3373 
+L 3155 3373 
+z
+" transform="scale(0.015625)"/>
+      </defs>
+      <use xlink:href="#FiraSans-Italic-2c2" transform="translate(0 0.296875)"/>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_19">
+      <path d="M 34.43875 158.489818 
+L 479.34 158.489818 
+" clip-path="url(#p46ecb93ff0)" style="fill: none; stroke: #e4e3de; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_20">
+      <defs>
+       <path id="m6b37330ec0" d="M 0 0 
+L -3.5 0 
+" style="stroke: #52514e; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m6b37330ec0" x="34.43875" y="158.489818" style="fill: #52514e; stroke: #52514e; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <!-- −1.0 -->
+      <g style="fill: #52514e" transform="translate(11.774141 162.931068) scale(0.095 -0.095)">
+       <use xlink:href="#FiraSans-Regular-90e"/>
+       <use xlink:href="#FiraSans-Regular-800" transform="translate(43 0)"/>
+       <use xlink:href="#FiraSans-Regular-873" transform="translate(86.296875 0)"/>
+       <use xlink:href="#FiraSans-Regular-7ff" transform="translate(109.09375 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_21">
+      <path d="M 34.43875 127.238909 
+L 479.34 127.238909 
+" clip-path="url(#p46ecb93ff0)" style="fill: none; stroke: #e4e3de; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_22">
+      <g>
+       <use xlink:href="#m6b37330ec0" x="34.43875" y="127.238909" style="fill: #52514e; stroke: #52514e; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <!-- −0.5 -->
+      <g style="fill: #52514e" transform="translate(10.254141 131.680159) scale(0.095 -0.095)">
+       <use xlink:href="#FiraSans-Regular-90e"/>
+       <use xlink:href="#FiraSans-Regular-7ff" transform="translate(50 0)"/>
+       <use xlink:href="#FiraSans-Regular-873" transform="translate(105.796875 0)"/>
+       <use xlink:href="#FiraSans-Regular-804" transform="translate(130.796875 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_23">
+      <path d="M 34.43875 95.988 
+L 479.34 95.988 
+" clip-path="url(#p46ecb93ff0)" style="fill: none; stroke: #e4e3de; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_24">
+      <g>
+       <use xlink:href="#m6b37330ec0" x="34.43875" y="95.988" style="fill: #52514e; stroke: #52514e; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <!-- 0.0 -->
+      <g style="fill: #52514e" transform="translate(14.671641 100.42925) scale(0.095 -0.095)">
+       <use xlink:href="#FiraSans-Regular-7ff"/>
+       <use xlink:href="#FiraSans-Regular-873" transform="translate(55.796875 0)"/>
+       <use xlink:href="#FiraSans-Regular-7ff" transform="translate(78.59375 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_25">
+      <path d="M 34.43875 64.737091 
+L 479.34 64.737091 
+" clip-path="url(#p46ecb93ff0)" style="fill: none; stroke: #e4e3de; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_26">
+      <g>
+       <use xlink:href="#m6b37330ec0" x="34.43875" y="64.737091" style="fill: #52514e; stroke: #52514e; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_14">
+      <!-- 0.5 -->
+      <g style="fill: #52514e" transform="translate(15.004141 69.178341) scale(0.095 -0.095)">
+       <use xlink:href="#FiraSans-Regular-7ff"/>
+       <use xlink:href="#FiraSans-Regular-873" transform="translate(55.796875 0)"/>
+       <use xlink:href="#FiraSans-Regular-804" transform="translate(80.796875 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_27">
+      <path d="M 34.43875 33.486182 
+L 479.34 33.486182 
+" clip-path="url(#p46ecb93ff0)" style="fill: none; stroke: #e4e3de; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_28">
+      <g>
+       <use xlink:href="#m6b37330ec0" x="34.43875" y="33.486182" style="fill: #52514e; stroke: #52514e; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_15">
+      <!-- 1.0 -->
+      <g style="fill: #52514e" transform="translate(15.859141 37.927432) scale(0.095 -0.095)">
+       <use xlink:href="#FiraSans-Regular-800"/>
+       <use xlink:href="#FiraSans-Regular-873" transform="translate(43.296875 0)"/>
+       <use xlink:href="#FiraSans-Regular-7ff" transform="translate(66.09375 0)"/>
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_29">
+    <path d="M 54.661534 158.489818 
+L 459.117216 33.486182 
+L 459.117216 33.486182 
+" clip-path="url(#p46ecb93ff0)" style="fill: none; stroke: #8d8c87; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_30">
+    <path d="M 54.661534 158.489818 
+L 61.638395 158.379512 
+L 68.817483 158.041149 
+L 76.097685 157.473633 
+L 83.479001 156.676481 
+L 91.062545 155.634485 
+L 98.848317 154.339852 
+L 106.836317 152.78595 
+L 115.127659 150.943596 
+L 123.621228 148.827313 
+L 132.418139 146.405836 
+L 141.619506 143.639605 
+L 151.225328 140.51599 
+L 161.235606 137.02595 
+L 171.852568 133.087426 
+L 183.177327 128.647464 
+L 195.513225 123.5683 
+L 209.163605 117.702874 
+L 225.03849 110.631958 
+L 245.867958 101.092465 
+L 293.189272 79.340126 
+L 309.266386 72.248996 
+L 322.916765 66.465442 
+L 335.252663 61.477169 
+L 346.577422 57.134776 
+L 357.194384 53.300006 
+L 367.204662 49.918678 
+L 376.709371 46.939724 
+L 385.809624 44.317246 
+L 394.606535 42.012094 
+L 403.100104 40.01553 
+L 411.290332 38.316596 
+L 419.278331 36.885707 
+L 427.064103 35.717024 
+L 434.647647 34.803453 
+L 442.028963 34.136744 
+L 449.309166 33.703146 
+L 456.38714 33.503191 
+L 459.117216 33.486182 
+L 459.117216 33.486182 
+" clip-path="url(#p46ecb93ff0)" style="fill: none; stroke: #9ec5f4; stroke-width: 1.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_31">
+    <path d="M 54.661534 158.489818 
+L 86.209077 158.378839 
+L 98.342748 158.102942 
+L 108.049684 157.664645 
+L 116.543253 157.061085 
+L 124.227911 156.295768 
+L 131.407 155.361399 
+L 138.282746 154.243632 
+L 144.855151 152.952724 
+L 151.326442 151.454639 
+L 157.696619 149.74885 
+L 163.965682 147.838464 
+L 170.234745 145.693455 
+L 176.503808 143.311997 
+L 182.873985 140.651161 
+L 189.345276 137.703966 
+L 196.018795 134.41549 
+L 202.894541 130.775891 
+L 210.07363 126.722393 
+L 217.758288 122.124211 
+L 226.150743 116.837096 
+L 235.655452 110.579034 
+L 247.586894 102.442131 
+L 281.763399 78.971167 
+L 291.268108 72.814709 
+L 299.559449 67.70295 
+L 307.244107 63.224461 
+L 314.423196 59.295894 
+L 321.298942 55.785776 
+L 327.871347 52.676109 
+L 334.342638 49.858854 
+L 340.712815 47.328764 
+L 346.981878 45.077018 
+L 353.250941 43.06109 
+L 359.520004 41.277528 
+L 365.890181 39.696687 
+L 372.361472 38.319909 
+L 379.034991 37.12848 
+L 386.011851 36.112623 
+L 393.292054 35.279273 
+L 401.077826 34.613034 
+L 409.672509 34.104697 
+L 419.480559 33.753259 
+L 431.61423 33.551371 
+L 450.724761 33.48679 
+L 459.117216 33.486182 
+L 459.117216 33.486182 
+" clip-path="url(#p46ecb93ff0)" style="fill: none; stroke: #6da7ec; stroke-width: 1.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_32">
+    <path d="M 54.661534 158.489818 
+L 123.92457 158.379194 
+L 136.664924 158.12097 
+L 145.86629 157.719095 
+L 153.34872 157.1764 
+L 159.820011 156.491377 
+L 165.684619 155.651318 
+L 171.043657 154.664463 
+L 176.099353 153.511142 
+L 180.952821 152.175229 
+L 185.604061 150.663413 
+L 190.154187 148.947434 
+L 194.6032 147.028683 
+L 198.951099 144.91269 
+L 203.298997 142.551151 
+L 207.646896 139.939987 
+L 212.095908 137.009287 
+L 216.646035 133.745196 
+L 221.398389 130.057706 
+L 226.352971 125.927686 
+L 231.610895 121.25352 
+L 237.374388 115.829662 
+L 244.047907 109.234613 
+L 252.844818 100.202201 
+L 271.44978 81.015694 
+L 278.224412 74.402893 
+L 284.08902 68.981982 
+L 289.448057 64.328785 
+L 294.402639 60.315261 
+L 299.154994 56.747243 
+L 303.70512 53.602264 
+L 308.154133 50.790352 
+L 312.603145 48.240524 
+L 317.052158 45.950424 
+L 321.50117 43.913861 
+L 325.950183 42.121234 
+L 330.500309 40.527129 
+L 335.151549 39.131173 
+L 340.005018 37.905706 
+L 345.161828 36.836504 
+L 350.621979 35.934194 
+L 356.587701 35.178608 
+L 363.160105 34.574253 
+L 370.743649 34.106862 
+L 379.843902 33.77679 
+L 391.977573 33.57444 
+L 412.200357 33.492342 
+L 459.117216 33.486182 
+L 459.117216 33.486182 
+" clip-path="url(#p46ecb93ff0)" style="fill: none; stroke: #3987e5; stroke-width: 1.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_33">
+    <path d="M 54.661534 158.489818 
+L 161.033378 158.379781 
+L 171.448112 158.130694 
+L 178.627201 157.748082 
+L 184.390694 157.224443 
+L 189.244162 156.566487 
+L 193.592061 155.75457 
+L 197.535504 154.792184 
+L 201.175605 153.676492 
+L 204.613478 152.391614 
+L 207.950237 150.902877 
+L 211.185883 149.208651 
+L 214.320414 147.312676 
+L 217.454946 145.149912 
+L 220.589478 142.7077 
+L 223.724009 139.97745 
+L 226.959655 136.85301 
+L 230.1953 133.419459 
+L 233.633173 129.442216 
+L 237.273274 124.882183 
+L 241.216717 119.575423 
+L 245.66573 113.200006 
+L 251.024768 105.113609 
+L 270.741982 74.963825 
+L 275.089881 68.957421 
+L 278.93221 64.015285 
+L 282.572311 59.691766 
+L 286.010184 55.952613 
+L 289.346943 52.655416 
+L 292.582589 49.774067 
+L 295.71712 47.276637 
+L 298.851652 45.060658 
+L 301.986184 43.1142 
+L 305.221829 41.371335 
+L 308.457474 39.879421 
+L 311.794234 38.580538 
+L 315.333221 37.440904 
+L 319.074436 36.469242 
+L 323.118993 35.648204 
+L 327.669119 34.958473 
+L 332.825929 34.410904 
+L 338.892764 33.998851 
+L 346.577422 33.712282 
+L 357.497726 33.546766 
+L 379.136105 33.488476 
+L 459.117216 33.486182 
+L 459.117216 33.486182 
+" clip-path="url(#p46ecb93ff0)" style="fill: none; stroke: #256abf; stroke-width: 1.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_34">
+    <path d="M 54.661534 158.489818 
+L 190.659757 158.378931 
+L 198.243301 158.133037 
+L 203.400111 157.755242 
+L 207.444668 157.245772 
+L 210.882541 156.594318 
+L 213.915959 155.7957 
+L 216.646035 154.850715 
+L 219.173883 153.745233 
+L 221.600617 152.440549 
+L 223.926237 150.935599 
+L 226.150743 149.236457 
+L 228.375249 147.260067 
+L 230.599756 144.986156 
+L 232.824262 142.398344 
+L 235.149882 139.34503 
+L 237.576616 135.773804 
+L 240.104464 131.639097 
+L 242.733426 126.907694 
+L 245.66573 121.153361 
+L 249.002489 114.081558 
+L 253.047046 104.95689 
+L 266.394084 74.403409 
+L 269.629729 67.787005 
+L 272.562033 62.286544 
+L 275.190995 57.805903 
+L 277.718843 53.92403 
+L 280.145577 50.598901 
+L 282.471197 47.778537 
+L 284.796817 45.305814 
+L 287.122437 43.163597 
+L 289.448057 41.329724 
+L 291.773678 39.77844 
+L 294.200412 38.430734 
+L 296.72826 37.286268 
+L 299.357222 36.337752 
+L 302.289525 35.522795 
+L 305.525171 34.862816 
+L 309.266386 34.338191 
+L 313.715398 33.94957 
+L 319.478892 33.683659 
+L 328.073575 33.534288 
+L 346.981878 33.487301 
+L 459.117216 33.486182 
+L 459.117216 33.486182 
+" clip-path="url(#p46ecb93ff0)" style="fill: none; stroke: #184f95; stroke-width: 1.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_35">
+    <path d="M 54.661534 158.489818 
+L 211.994794 158.379038 
+L 217.252718 158.135501 
+L 220.791705 157.763321 
+L 223.622895 157.246542 
+L 225.948515 156.603839 
+L 228.071908 155.783576 
+L 229.993072 154.796922 
+L 231.813123 153.600594 
+L 233.532059 152.195042 
+L 235.149882 150.591649 
+L 236.767705 148.683654 
+L 238.385528 146.441562 
+L 240.104464 143.664974 
+L 241.823401 140.459585 
+L 243.643451 136.583862 
+L 245.564616 131.954869 
+L 247.688008 126.220722 
+L 250.013628 119.266955 
+L 252.743704 110.374836 
+L 256.788261 96.343964 
+L 262.046185 78.230815 
+L 264.877375 69.302019 
+L 267.202995 62.673495 
+L 269.326387 57.274486 
+L 271.247552 52.964378 
+L 273.067602 49.392467 
+L 274.887653 46.307765 
+L 276.606589 43.820472 
+L 278.325526 41.717966 
+L 280.044463 39.9658 
+L 281.763399 38.526066 
+L 283.58345 37.298574 
+L 285.504614 36.284424 
+L 287.526893 35.474252 
+L 289.751399 34.825034 
+L 292.279247 34.319691 
+L 295.413779 33.932681 
+L 299.458336 33.674094 
+L 305.525171 33.531329 
+L 319.478892 33.487117 
+L 459.117216 33.486182 
+L 459.117216 33.486182 
+" clip-path="url(#p46ecb93ff0)" style="fill: none; stroke: #0d366b; stroke-width: 1.6; stroke-linecap: square"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 34.43875 164.74 
+L 34.43875 27.236 
+" style="fill: none; stroke: #8d8c87; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 34.43875 164.74 
+L 479.34 164.74 
+" style="fill: none; stroke: #8d8c87; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_16">
+    <!-- Iterates of (3x − x³)/2: degree 3^k after k steps -->
+    <g style="fill: #52514e" transform="translate(34.43875 19.236) scale(0.096 -0.096)">
+     <defs>
+      <path id="FiraSans-Medium-7a" d="M 1363 4422 
+L 1363 0 
+L 518 0 
+L 518 4422 
+L 1363 4422 
+z
+" transform="scale(0.015625)"/>
+      <path id="FiraSans-Medium-28b" d="M 2432 160 
+Q 2253 32 2032 -32 
+Q 1811 -96 1581 -96 
+Q 1082 -90 822 188 
+Q 563 467 563 1011 
+L 563 2797 
+L 32 2797 
+L 32 3386 
+L 563 3386 
+L 563 4134 
+L 1382 4230 
+L 1382 3386 
+L 2170 3386 
+L 2086 2797 
+L 1382 2797 
+L 1382 1030 
+Q 1382 781 1468 672 
+Q 1555 563 1741 563 
+Q 1926 563 2144 685 
+L 2432 160 
+z
+" transform="scale(0.015625)"/>
+      <path id="FiraSans-Medium-1a1" d="M 3270 1773 
+Q 3270 1709 3251 1440 
+L 1126 1440 
+Q 1165 947 1382 736 
+Q 1600 525 1958 525 
+Q 2182 525 2380 598 
+Q 2579 672 2803 826 
+L 3142 358 
+Q 2579 -96 1888 -96 
+Q 1114 -96 694 377 
+Q 275 851 275 1670 
+Q 275 2189 454 2601 
+Q 634 3014 973 3248 
+Q 1312 3482 1779 3482 
+Q 2490 3482 2880 3030 
+Q 3270 2579 3270 1773 
+z
+M 2458 2010 
+Q 2458 2899 1798 2899 
+Q 1498 2899 1328 2678 
+Q 1158 2458 1126 1971 
+L 2458 1971 
+L 2458 2010 
+z
+" transform="scale(0.015625)"/>
+      <path id="FiraSans-Medium-26d" d="M 2163 3475 
+Q 2349 3475 2502 3430 
+L 2362 2637 
+Q 2208 2675 2061 2675 
+Q 1760 2675 1587 2460 
+Q 1414 2246 1312 1805 
+L 1312 0 
+L 493 0 
+L 493 3386 
+L 1203 3386 
+L 1280 2720 
+Q 1402 3085 1632 3280 
+Q 1862 3475 2163 3475 
+z
+" transform="scale(0.015625)"/>
+      <path id="FiraSans-Medium-154" d="M 2995 896 
+Q 2995 698 3056 605 
+Q 3117 512 3251 461 
+L 3078 -83 
+Q 2790 -58 2608 57 
+Q 2426 173 2330 410 
+Q 2157 154 1897 29 
+Q 1638 -96 1318 -96 
+Q 813 -96 518 192 
+Q 224 480 224 947 
+Q 224 1498 624 1789 
+Q 1024 2080 1766 2080 
+L 2189 2080 
+L 2189 2272 
+Q 2189 2598 2038 2729 
+Q 1888 2861 1555 2861 
+Q 1184 2861 659 2682 
+L 467 3238 
+Q 1101 3482 1696 3482 
+Q 2995 3482 2995 2317 
+L 2995 896 
+z
+M 1536 499 
+Q 1952 499 2189 915 
+L 2189 1600 
+L 1850 1600 
+Q 1056 1600 1056 1011 
+Q 1056 768 1177 633 
+Q 1299 499 1536 499 
+z
+" transform="scale(0.015625)"/>
+      <path id="FiraSans-Medium-27d" d="M 1562 3482 
+Q 2246 3482 2765 3078 
+L 2445 2598 
+Q 2010 2874 1594 2874 
+Q 1350 2874 1216 2781 
+Q 1082 2688 1082 2534 
+Q 1082 2419 1139 2342 
+Q 1197 2266 1347 2198 
+Q 1498 2131 1792 2048 
+Q 2342 1901 2608 1657 
+Q 2874 1414 2874 979 
+Q 2874 474 2464 189 
+Q 2054 -96 1446 -96 
+Q 1030 -96 688 32 
+Q 346 160 96 384 
+L 506 845 
+Q 947 512 1427 512 
+Q 1702 512 1865 621 
+Q 2029 730 2029 922 
+Q 2029 1069 1968 1155 
+Q 1907 1242 1750 1309 
+Q 1594 1376 1261 1472 
+Q 742 1613 499 1865 
+Q 256 2118 256 2496 
+Q 256 2778 419 3002 
+Q 582 3226 880 3354 
+Q 1178 3482 1562 3482 
+z
+" transform="scale(0.015625)"/>
+      <path id="FiraSans-Medium-2" transform="scale(0.015625)"/>
+      <path id="FiraSans-Medium-236" d="M 1875 3482 
+Q 2624 3482 3043 3005 
+Q 3462 2528 3462 1696 
+Q 3462 1165 3270 758 
+Q 3078 352 2720 128 
+Q 2362 -96 1869 -96 
+Q 1120 -96 697 381 
+Q 275 858 275 1696 
+Q 275 2227 467 2630 
+Q 659 3034 1020 3258 
+Q 1382 3482 1875 3482 
+z
+M 1875 2861 
+Q 1139 2861 1139 1696 
+Q 1139 1094 1321 809 
+Q 1504 525 1869 525 
+Q 2234 525 2416 813 
+Q 2598 1101 2598 1696 
+Q 2598 2291 2416 2576 
+Q 2234 2861 1875 2861 
+z
+" transform="scale(0.015625)"/>
+      <path id="FiraSans-Medium-1c9" d="M 1862 4211 
+Q 1619 4211 1513 4099 
+Q 1408 3987 1408 3744 
+L 1408 3386 
+L 2221 3386 
+L 2131 2797 
+L 1408 2797 
+L 1408 0 
+L 589 0 
+L 589 2797 
+L 38 2797 
+L 38 3386 
+L 589 3386 
+L 589 3757 
+Q 589 4237 899 4534 
+Q 1210 4832 1779 4832 
+Q 2227 4832 2656 4634 
+L 2419 4083 
+Q 2144 4211 1862 4211 
+z
+" transform="scale(0.015625)"/>
+      <path id="FiraSans-Medium-88f" d="M 1920 5101 
+Q 1446 4422 1232 3785 
+Q 1018 3149 1018 2240 
+Q 1018 1338 1232 698 
+Q 1446 58 1920 -621 
+L 1395 -973 
+Q 979 -390 739 16 
+Q 499 422 339 976 
+Q 179 1530 179 2240 
+Q 179 2950 339 3504 
+Q 499 4058 739 4464 
+Q 979 4870 1395 5453 
+L 1920 5101 
+z
+" transform="scale(0.015625)"/>
+      <path id="FiraSans-Medium-802" d="M 1485 4384 
+Q 1914 4384 2224 4237 
+Q 2534 4090 2691 3840 
+Q 2848 3590 2848 3290 
+Q 2848 2899 2624 2640 
+Q 2400 2381 2010 2278 
+Q 2438 2240 2713 1971 
+Q 2989 1702 2989 1229 
+Q 2989 858 2800 557 
+Q 2611 256 2259 80 
+Q 1907 -96 1427 -96 
+Q 544 -96 32 525 
+L 486 960 
+Q 704 742 915 643 
+Q 1126 544 1382 544 
+Q 1728 544 1936 739 
+Q 2144 934 2144 1267 
+Q 2144 1638 1949 1798 
+Q 1754 1958 1370 1958 
+L 1030 1958 
+L 1126 2541 
+L 1357 2541 
+Q 1670 2541 1859 2713 
+Q 2048 2886 2048 3194 
+Q 2048 3456 1875 3606 
+Q 1702 3757 1414 3757 
+Q 1165 3757 960 3664 
+Q 755 3571 550 3379 
+L 134 3834 
+Q 717 4384 1485 4384 
+z
+" transform="scale(0.015625)"/>
+      <path id="FiraSans-Medium-2c9" d="M 2086 1811 
+L 3219 0 
+L 2272 0 
+L 1574 1344 
+L 883 0 
+L -19 0 
+L 1107 1786 
+L 96 3386 
+L 1030 3386 
+L 1606 2234 
+L 2176 3386 
+L 3066 3386 
+L 2086 1811 
+z
+" transform="scale(0.015625)"/>
+      <path id="FiraSans-Medium-90e" d="M 352 1798 
+L 352 2451 
+L 2918 2451 
+L 2918 1798 
+L 352 1798 
+z
+" transform="scale(0.015625)"/>
+      <path id="FiraSans-Medium-84c" d="M 1267 4793 
+Q 1709 4793 1955 4598 
+Q 2202 4403 2202 4102 
+Q 2202 3865 2051 3702 
+Q 1901 3539 1626 3475 
+Q 1926 3449 2112 3286 
+Q 2298 3123 2298 2822 
+Q 2298 2464 2010 2224 
+Q 1722 1984 1222 1984 
+Q 621 1984 262 2393 
+L 621 2732 
+Q 749 2598 883 2537 
+Q 1018 2476 1184 2476 
+Q 1389 2476 1510 2575 
+Q 1632 2675 1632 2860 
+Q 1632 3059 1513 3148 
+Q 1395 3238 1165 3238 
+L 934 3238 
+L 1011 3673 
+L 1165 3673 
+Q 1357 3673 1465 3762 
+Q 1574 3852 1574 4012 
+Q 1574 4160 1472 4240 
+Q 1370 4320 1197 4320 
+Q 915 4320 646 4089 
+L 326 4428 
+Q 717 4793 1267 4793 
+z
+" transform="scale(0.015625)"/>
+      <path id="FiraSans-Medium-890" d="M 678 5453 
+Q 1094 4877 1334 4467 
+Q 1574 4058 1734 3507 
+Q 1894 2957 1894 2240 
+Q 1894 1523 1734 972 
+Q 1574 422 1334 12 
+Q 1094 -397 678 -973 
+L 160 -621 
+Q 627 58 844 698 
+Q 1062 1338 1062 2240 
+Q 1062 3142 844 3779 
+Q 627 4416 160 5101 
+L 678 5453 
+z
+" transform="scale(0.015625)"/>
+      <path id="FiraSans-Medium-879" d="M 2061 5197 
+L 2765 5037 
+L 1274 -691 
+L 563 -525 
+L 2061 5197 
+z
+" transform="scale(0.015625)"/>
+      <path id="FiraSans-Medium-801" d="M 1491 4384 
+Q 1926 4384 2243 4224 
+Q 2560 4064 2726 3789 
+Q 2893 3514 2893 3174 
+Q 2893 2810 2736 2474 
+Q 2579 2138 2214 1728 
+Q 1850 1318 1146 646 
+L 2989 646 
+L 2899 0 
+L 218 0 
+L 218 602 
+Q 1037 1434 1392 1834 
+Q 1747 2234 1897 2518 
+Q 2048 2803 2048 3110 
+Q 2048 3405 1878 3571 
+Q 1709 3738 1427 3738 
+Q 1178 3738 989 3632 
+Q 800 3526 595 3283 
+L 96 3680 
+Q 640 4384 1491 4384 
+z
+" transform="scale(0.015625)"/>
+      <path id="FiraSans-Medium-86b" d="M 762 941 
+Q 979 941 1132 790 
+Q 1286 640 1286 422 
+Q 1286 211 1132 57 
+Q 979 -96 762 -96 
+Q 550 -96 400 57 
+Q 250 211 250 422 
+Q 250 640 397 790 
+Q 544 941 762 941 
+z
+M 762 3219 
+Q 979 3219 1132 3068 
+Q 1286 2918 1286 2700 
+Q 1286 2489 1132 2335 
+Q 979 2182 762 2182 
+Q 550 2182 400 2335 
+Q 250 2489 250 2700 
+Q 250 2918 397 3068 
+Q 544 3219 762 3219 
+z
+" transform="scale(0.015625)"/>
+      <path id="FiraSans-Medium-18e" d="M 3341 4742 
+L 3341 0 
+L 2618 0 
+L 2560 429 
+Q 2400 186 2153 45 
+Q 1907 -96 1594 -96 
+Q 973 -96 640 384 
+Q 307 864 307 1690 
+Q 307 2208 473 2614 
+Q 640 3021 950 3251 
+Q 1261 3482 1670 3482 
+Q 2157 3482 2522 3117 
+L 2522 4832 
+L 3341 4742 
+z
+M 1824 525 
+Q 2042 525 2208 630 
+Q 2374 736 2522 960 
+L 2522 2509 
+Q 2374 2688 2224 2777 
+Q 2074 2867 1875 2867 
+Q 1549 2867 1360 2576 
+Q 1171 2285 1171 1696 
+Q 1171 1069 1337 797 
+Q 1504 525 1824 525 
+z
+" transform="scale(0.015625)"/>
+      <path id="FiraSans-Medium-1cc" d="M 3437 3206 
+Q 3110 3091 2458 3091 
+Q 2771 2950 2921 2742 
+Q 3072 2534 3072 2221 
+Q 3072 1888 2909 1632 
+Q 2746 1376 2435 1229 
+Q 2125 1082 1709 1082 
+Q 1478 1082 1306 1133 
+Q 1165 1037 1165 883 
+Q 1165 646 1574 646 
+L 2093 646 
+Q 2464 646 2742 524 
+Q 3021 403 3174 182 
+Q 3328 -38 3328 -314 
+Q 3328 -826 2893 -1110 
+Q 2458 -1395 1638 -1395 
+Q 1050 -1395 714 -1273 
+Q 378 -1152 237 -921 
+Q 96 -691 96 -333 
+L 832 -333 
+Q 832 -512 899 -614 
+Q 966 -717 1142 -768 
+Q 1318 -819 1651 -819 
+Q 2118 -819 2310 -704 
+Q 2502 -589 2502 -371 
+Q 2502 -179 2355 -73 
+Q 2208 32 1926 32 
+L 1414 32 
+Q 934 32 691 217 
+Q 448 403 448 685 
+Q 448 864 553 1030 
+Q 659 1197 845 1312 
+Q 538 1472 394 1705 
+Q 250 1939 250 2266 
+Q 250 2630 429 2905 
+Q 608 3181 925 3331 
+Q 1242 3482 1651 3482 
+Q 2189 3469 2518 3561 
+Q 2848 3654 3232 3859 
+L 3437 3206 
+z
+M 1664 2925 
+Q 1389 2925 1232 2749 
+Q 1075 2573 1075 2278 
+Q 1075 1971 1235 1792 
+Q 1395 1613 1677 1613 
+Q 1971 1613 2124 1789 
+Q 2278 1965 2278 2285 
+Q 2278 2925 1664 2925 
+z
+" transform="scale(0.015625)"/>
+      <path id="FiraSans-Medium-987" d="M 2131 5389 
+L 3341 3373 
+L 2515 3373 
+L 1754 4742 
+L 1011 3373 
+L 179 3373 
+L 1389 5389 
+L 2131 5389 
+z
+" transform="scale(0.015625)"/>
+      <path id="FiraSans-Medium-207" d="M 1312 4832 
+L 1312 0 
+L 493 0 
+L 493 4742 
+L 1312 4832 
+z
+M 3341 3386 
+L 2214 1894 
+L 3450 0 
+L 2509 0 
+L 1344 1850 
+L 2477 3386 
+L 3341 3386 
+z
+" transform="scale(0.015625)"/>
+      <path id="FiraSans-Medium-262" d="M 2246 3482 
+Q 2886 3482 3193 3014 
+Q 3501 2547 3501 1702 
+Q 3501 1178 3344 771 
+Q 3187 365 2883 134 
+Q 2579 -96 2163 -96 
+Q 1626 -96 1312 275 
+L 1312 -1306 
+L 493 -1395 
+L 493 3386 
+L 1210 3386 
+L 1254 2970 
+Q 1453 3226 1709 3354 
+Q 1965 3482 2246 3482 
+z
+M 1933 531 
+Q 2643 531 2643 1696 
+Q 2643 2317 2483 2592 
+Q 2323 2867 2003 2867 
+Q 1798 2867 1619 2742 
+Q 1440 2618 1312 2406 
+L 1312 883 
+Q 1549 531 1933 531 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#FiraSans-Medium-7a"/>
+     <use xlink:href="#FiraSans-Medium-28b" transform="translate(29.40625 0)"/>
+     <use xlink:href="#FiraSans-Medium-1a1" transform="translate(65.203125 0)"/>
+     <use xlink:href="#FiraSans-Medium-26d" transform="translate(120.109375 0)"/>
+     <use xlink:href="#FiraSans-Medium-154" transform="translate(156.015625 0)"/>
+     <use xlink:href="#FiraSans-Medium-28b" transform="translate(210.609375 0)"/>
+     <use xlink:href="#FiraSans-Medium-1a1" transform="translate(246.40625 0)"/>
+     <use xlink:href="#FiraSans-Medium-27d" transform="translate(301.3125 0)"/>
+     <use xlink:href="#FiraSans-Medium-2" transform="translate(348.90625 0)"/>
+     <use xlink:href="#FiraSans-Medium-236" transform="translate(373.90625 0)"/>
+     <use xlink:href="#FiraSans-Medium-1c9" transform="translate(432.3125 0)"/>
+     <use xlink:href="#FiraSans-Medium-2" transform="translate(467.015625 0)"/>
+     <use xlink:href="#FiraSans-Medium-88f" transform="translate(492.015625 0)"/>
+     <use xlink:href="#FiraSans-Medium-802" transform="translate(524.421875 0)"/>
+     <use xlink:href="#FiraSans-Medium-2c9" transform="translate(575.421875 0)"/>
+     <use xlink:href="#FiraSans-Medium-2" transform="translate(625.421875 0)"/>
+     <use xlink:href="#FiraSans-Medium-90e" transform="translate(650.421875 0)"/>
+     <use xlink:href="#FiraSans-Medium-2" transform="translate(701.421875 0)"/>
+     <use xlink:href="#FiraSans-Medium-2c9" transform="translate(726.421875 0)"/>
+     <use xlink:href="#FiraSans-Medium-84c" transform="translate(777.015625 0)"/>
+     <use xlink:href="#FiraSans-Medium-890" transform="translate(817.015625 0)"/>
+     <use xlink:href="#FiraSans-Medium-879" transform="translate(849.421875 0)"/>
+     <use xlink:href="#FiraSans-Medium-801" transform="translate(897.421875 0)"/>
+     <use xlink:href="#FiraSans-Medium-86b" transform="translate(948.125 0)"/>
+     <use xlink:href="#FiraSans-Medium-2" transform="translate(972.125 0)"/>
+     <use xlink:href="#FiraSans-Medium-18e" transform="translate(997.125 0)"/>
+     <use xlink:href="#FiraSans-Medium-1a1" transform="translate(1057.03125 0)"/>
+     <use xlink:href="#FiraSans-Medium-1cc" transform="translate(1111.9375 0)"/>
+     <use xlink:href="#FiraSans-Medium-26d" transform="translate(1165.640625 0)"/>
+     <use xlink:href="#FiraSans-Medium-1a1" transform="translate(1202.046875 0)"/>
+     <use xlink:href="#FiraSans-Medium-1a1" transform="translate(1256.953125 0)"/>
+     <use xlink:href="#FiraSans-Medium-2" transform="translate(1311.859375 0)"/>
+     <use xlink:href="#FiraSans-Medium-802" transform="translate(1336.859375 0)"/>
+     <use xlink:href="#FiraSans-Medium-987" transform="translate(1387.859375 0)"/>
+     <use xlink:href="#FiraSans-Medium-207" transform="translate(1442.859375 0)"/>
+     <use xlink:href="#FiraSans-Medium-2" transform="translate(1496.265625 0)"/>
+     <use xlink:href="#FiraSans-Medium-154" transform="translate(1521.265625 0)"/>
+     <use xlink:href="#FiraSans-Medium-1c9" transform="translate(1575.859375 0)"/>
+     <use xlink:href="#FiraSans-Medium-28b" transform="translate(1610.5625 0)"/>
+     <use xlink:href="#FiraSans-Medium-1a1" transform="translate(1646.359375 0)"/>
+     <use xlink:href="#FiraSans-Medium-26d" transform="translate(1701.265625 0)"/>
+     <use xlink:href="#FiraSans-Medium-2" transform="translate(1740.671875 0)"/>
+     <use xlink:href="#FiraSans-Medium-207" transform="translate(1765.671875 0)"/>
+     <use xlink:href="#FiraSans-Medium-2" transform="translate(1819.078125 0)"/>
+     <use xlink:href="#FiraSans-Medium-27d" transform="translate(1844.078125 0)"/>
+     <use xlink:href="#FiraSans-Medium-28b" transform="translate(1891.671875 0)"/>
+     <use xlink:href="#FiraSans-Medium-1a1" transform="translate(1927.46875 0)"/>
+     <use xlink:href="#FiraSans-Medium-262" transform="translate(1982.375 0)"/>
+     <use xlink:href="#FiraSans-Medium-27d" transform="translate(2041.96875 0)"/>
+    </g>
+   </g>
+   <g id="legend_1">
+    <g id="patch_5">
+     <path d="M 290.062266 160.99 
+L 474.09 160.99 
+Q 475.59 160.99 475.59 159.49 
+L 475.59 109.24 
+Q 475.59 107.74 474.09 107.74 
+L 290.062266 107.74 
+Q 288.562266 107.74 288.562266 109.24 
+L 288.562266 159.49 
+Q 288.562266 160.99 290.062266 160.99 
+z
+" style="fill: #fcfcfb; opacity: 0.92; stroke: #fcfcfb; stroke-linejoin: miter"/>
+    </g>
+    <g id="line2d_36">
+     <path d="M 291.562266 115.1275 
+L 299.062266 115.1275 
+L 306.562266 115.1275 
+" style="fill: none; stroke: #8d8c87; stroke-linecap: square"/>
+    </g>
+    <g id="text_17">
+     <!-- x -->
+     <g transform="translate(312.562266 117.7525) scale(0.075 -0.075)">
+      <defs>
+       <path id="FiraSans-Regular-2c9" d="M 1901 1805 
+L 3072 0 
+L 2362 0 
+L 1536 1427 
+L 698 0 
+L 32 0 
+L 1210 1779 
+L 166 3373 
+L 858 3373 
+L 1562 2138 
+L 2272 3373 
+L 2938 3373 
+L 1901 1805 
+z
+" transform="scale(0.015625)"/>
+      </defs>
+      <use xlink:href="#FiraSans-Regular-2c9"/>
+     </g>
+    </g>
+    <g id="line2d_37">
+     <path d="M 291.562266 127.8775 
+L 299.062266 127.8775 
+L 306.562266 127.8775 
+" style="fill: none; stroke: #9ec5f4; stroke-width: 1.6; stroke-linecap: square"/>
+    </g>
+    <g id="text_18">
+     <!-- 1 step, degree 3 -->
+     <g transform="translate(312.562266 130.5025) scale(0.075 -0.075)">
+      <defs>
+       <path id="FiraSans-Regular-2" transform="scale(0.015625)"/>
+       <path id="FiraSans-Regular-27d" d="M 1523 3450 
+Q 1869 3450 2144 3354 
+Q 2419 3258 2669 3066 
+L 2419 2694 
+Q 2189 2842 1981 2912 
+Q 1773 2982 1542 2982 
+Q 1254 2982 1088 2864 
+Q 922 2746 922 2541 
+Q 922 2336 1078 2221 
+Q 1235 2106 1645 1997 
+Q 2208 1856 2486 1613 
+Q 2765 1370 2765 947 
+Q 2765 448 2377 185 
+Q 1990 -77 1434 -77 
+Q 666 -77 160 365 
+L 474 723 
+Q 902 397 1421 397 
+Q 1754 397 1949 534 
+Q 2144 672 2144 909 
+Q 2144 1082 2073 1187 
+Q 2003 1293 1830 1373 
+Q 1658 1453 1325 1542 
+Q 787 1683 547 1920 
+Q 307 2157 307 2522 
+Q 307 2784 464 2998 
+Q 621 3213 899 3331 
+Q 1178 3450 1523 3450 
+z
+" transform="scale(0.015625)"/>
+       <path id="FiraSans-Regular-28b" d="M 2310 154 
+Q 1978 -77 1555 -77 
+Q 1126 -77 886 169 
+Q 646 416 646 883 
+L 646 2918 
+L 58 2918 
+L 58 3373 
+L 646 3373 
+L 646 4134 
+L 1235 4205 
+L 1235 3373 
+L 2035 3373 
+L 1971 2918 
+L 1235 2918 
+L 1235 909 
+Q 1235 646 1328 528 
+Q 1421 410 1638 410 
+Q 1837 410 2086 544 
+L 2310 154 
+z
+" transform="scale(0.015625)"/>
+       <path id="FiraSans-Regular-1a1" d="M 3155 1786 
+Q 3155 1638 3142 1485 
+L 992 1485 
+Q 1030 928 1273 665 
+Q 1517 403 1901 403 
+Q 2144 403 2349 473 
+Q 2554 544 2778 698 
+L 3034 346 
+Q 2496 -77 1856 -77 
+Q 1152 -77 758 384 
+Q 365 845 365 1651 
+Q 365 2176 534 2582 
+Q 704 2989 1021 3219 
+Q 1338 3450 1766 3450 
+Q 2438 3450 2796 3008 
+Q 3155 2566 3155 1786 
+z
+M 2573 1958 
+Q 2573 2458 2374 2720 
+Q 2176 2982 1779 2982 
+Q 1056 2982 992 1920 
+L 2573 1920 
+L 2573 1958 
+z
+" transform="scale(0.015625)"/>
+       <path id="FiraSans-Regular-262" d="M 2157 3450 
+Q 2803 3450 3104 2989 
+Q 3405 2528 3405 1690 
+Q 3405 896 3059 409 
+Q 2714 -77 2080 -77 
+Q 1517 -77 1197 307 
+L 1197 -1293 
+L 608 -1363 
+L 608 3373 
+L 1114 3373 
+L 1158 2918 
+Q 1344 3174 1606 3312 
+Q 1869 3450 2157 3450 
+z
+M 1939 403 
+Q 2771 403 2771 1690 
+Q 2771 2982 2010 2982 
+Q 1760 2982 1555 2835 
+Q 1350 2688 1197 2458 
+L 1197 813 
+Q 1325 614 1517 508 
+Q 1709 403 1939 403 
+z
+" transform="scale(0.015625)"/>
+       <path id="FiraSans-Regular-86c" d="M 762 813 
+Q 954 813 1082 685 
+Q 1210 557 1210 371 
+Q 1210 173 1094 -83 
+L 666 -1062 
+L 243 -1062 
+L 499 0 
+Q 416 64 368 160 
+Q 320 256 320 371 
+Q 320 557 448 685 
+Q 576 813 762 813 
+z
+" transform="scale(0.015625)"/>
+       <path id="FiraSans-Regular-18e" d="M 3219 4730 
+L 3219 0 
+L 2701 0 
+L 2643 467 
+Q 2477 211 2227 67 
+Q 1978 -77 1670 -77 
+Q 1069 -77 733 396 
+Q 397 870 397 1670 
+Q 397 2189 557 2592 
+Q 717 2995 1017 3222 
+Q 1318 3450 1722 3450 
+Q 2240 3450 2630 3034 
+L 2630 4800 
+L 3219 4730 
+z
+M 1798 390 
+Q 2067 390 2259 515 
+Q 2451 640 2630 890 
+L 2630 2541 
+Q 2464 2758 2275 2870 
+Q 2086 2982 1850 2982 
+Q 1459 2982 1244 2656 
+Q 1030 2330 1030 1683 
+Q 1030 1030 1228 710 
+Q 1427 390 1798 390 
+z
+" transform="scale(0.015625)"/>
+       <path id="FiraSans-Regular-1cc" d="M 3328 3219 
+Q 3136 3155 2905 3136 
+Q 2675 3117 2342 3117 
+Q 2938 2848 2938 2266 
+Q 2938 1760 2592 1440 
+Q 2246 1120 1651 1120 
+Q 1421 1120 1222 1184 
+Q 1146 1133 1101 1046 
+Q 1056 960 1056 870 
+Q 1056 595 1498 595 
+L 2035 595 
+Q 2374 595 2636 473 
+Q 2899 352 3043 141 
+Q 3187 -70 3187 -339 
+Q 3187 -832 2784 -1097 
+Q 2381 -1363 1606 -1363 
+Q 1062 -1363 745 -1251 
+Q 429 -1139 294 -915 
+Q 160 -691 160 -339 
+L 691 -339 
+Q 691 -544 768 -662 
+Q 845 -781 1043 -841 
+Q 1242 -902 1606 -902 
+Q 2138 -902 2365 -771 
+Q 2592 -640 2592 -378 
+Q 2592 -141 2413 -19 
+Q 2234 102 1914 102 
+L 1382 102 
+Q 954 102 733 284 
+Q 512 467 512 742 
+Q 512 909 608 1062 
+Q 704 1216 883 1338 
+Q 589 1491 451 1718 
+Q 314 1946 314 2272 
+Q 314 2611 483 2880 
+Q 653 3149 950 3299 
+Q 1248 3450 1613 3450 
+Q 2010 3443 2278 3478 
+Q 2547 3514 2723 3574 
+Q 2899 3635 3155 3750 
+L 3328 3219 
+z
+M 1613 3027 
+Q 1280 3027 1097 2819 
+Q 915 2611 915 2272 
+Q 915 1926 1100 1718 
+Q 1286 1510 1626 1510 
+Q 1971 1510 2153 1712 
+Q 2336 1914 2336 2278 
+Q 2336 3027 1613 3027 
+z
+" transform="scale(0.015625)"/>
+       <path id="FiraSans-Regular-26d" d="M 2074 3450 
+Q 2253 3450 2406 3411 
+L 2298 2835 
+Q 2144 2874 2003 2874 
+Q 1690 2874 1498 2643 
+Q 1306 2413 1197 1926 
+L 1197 0 
+L 608 0 
+L 608 3373 
+L 1114 3373 
+L 1171 2688 
+Q 1306 3066 1536 3258 
+Q 1766 3450 2074 3450 
+z
+" transform="scale(0.015625)"/>
+       <path id="FiraSans-Regular-802" d="M 1440 4346 
+Q 1837 4346 2121 4198 
+Q 2406 4051 2556 3801 
+Q 2707 3552 2707 3258 
+Q 2707 2867 2480 2614 
+Q 2253 2362 1875 2272 
+Q 2304 2234 2573 1965 
+Q 2842 1696 2842 1235 
+Q 2842 864 2662 563 
+Q 2483 262 2150 92 
+Q 1818 -77 1382 -77 
+Q 992 -77 665 67 
+Q 339 211 96 499 
+L 448 826 
+Q 659 608 880 505 
+Q 1101 403 1363 403 
+Q 1766 403 1996 630 
+Q 2227 858 2227 1242 
+Q 2227 1664 2009 1837 
+Q 1792 2010 1376 2010 
+L 1056 2010 
+L 1126 2464 
+L 1344 2464 
+Q 1677 2464 1897 2662 
+Q 2118 2861 2118 3219 
+Q 2118 3520 1926 3696 
+Q 1734 3872 1408 3872 
+Q 1158 3872 950 3782 
+Q 742 3693 525 3488 
+L 218 3840 
+Q 762 4346 1440 4346 
+z
+" transform="scale(0.015625)"/>
+      </defs>
+      <use xlink:href="#FiraSans-Regular-800"/>
+      <use xlink:href="#FiraSans-Regular-2" transform="translate(43.296875 0)"/>
+      <use xlink:href="#FiraSans-Regular-27d" transform="translate(69.796875 0)"/>
+      <use xlink:href="#FiraSans-Regular-28b" transform="translate(116.5 0)"/>
+      <use xlink:href="#FiraSans-Regular-1a1" transform="translate(151.09375 0)"/>
+      <use xlink:href="#FiraSans-Regular-262" transform="translate(205.59375 0)"/>
+      <use xlink:href="#FiraSans-Regular-86c" transform="translate(264 0)"/>
+      <use xlink:href="#FiraSans-Regular-2" transform="translate(288 0)"/>
+      <use xlink:href="#FiraSans-Regular-18e" transform="translate(314.5 0)"/>
+      <use xlink:href="#FiraSans-Regular-1a1" transform="translate(374.296875 0)"/>
+      <use xlink:href="#FiraSans-Regular-1cc" transform="translate(428.796875 0)"/>
+      <use xlink:href="#FiraSans-Regular-26d" transform="translate(480.796875 0)"/>
+      <use xlink:href="#FiraSans-Regular-1a1" transform="translate(516.390625 0)"/>
+      <use xlink:href="#FiraSans-Regular-1a1" transform="translate(570.890625 0)"/>
+      <use xlink:href="#FiraSans-Regular-2" transform="translate(625.390625 0)"/>
+      <use xlink:href="#FiraSans-Regular-802" transform="translate(651.890625 0)"/>
+     </g>
+    </g>
+    <g id="line2d_38">
+     <path d="M 291.562266 140.6275 
+L 299.062266 140.6275 
+L 306.562266 140.6275 
+" style="fill: none; stroke: #6da7ec; stroke-width: 1.6; stroke-linecap: square"/>
+    </g>
+    <g id="text_19">
+     <!-- 2 steps, degree 9 -->
+     <g transform="translate(312.562266 143.2525) scale(0.075 -0.075)">
+      <defs>
+       <path id="FiraSans-Regular-808" d="M 1658 4346 
+Q 2336 4346 2688 3901 
+Q 3040 3456 3040 2682 
+Q 3040 1805 2803 1270 
+Q 2566 736 2080 419 
+Q 1594 102 762 -141 
+L 627 301 
+Q 1485 544 1942 960 
+Q 2400 1376 2432 2067 
+Q 2285 1837 2035 1696 
+Q 1786 1555 1472 1555 
+Q 1139 1555 870 1724 
+Q 602 1894 445 2204 
+Q 288 2515 288 2931 
+Q 288 3366 473 3686 
+Q 659 4006 969 4176 
+Q 1280 4346 1658 4346 
+z
+M 1594 2016 
+Q 2099 2016 2445 2547 
+Q 2458 3258 2269 3568 
+Q 2080 3878 1670 3878 
+Q 1293 3878 1088 3628 
+Q 883 3379 883 2918 
+Q 883 2470 1075 2243 
+Q 1267 2016 1594 2016 
+z
+" transform="scale(0.015625)"/>
+      </defs>
+      <use xlink:href="#FiraSans-Regular-801"/>
+      <use xlink:href="#FiraSans-Regular-2" transform="translate(49.5 0)"/>
+      <use xlink:href="#FiraSans-Regular-27d" transform="translate(76 0)"/>
+      <use xlink:href="#FiraSans-Regular-28b" transform="translate(122.703125 0)"/>
+      <use xlink:href="#FiraSans-Regular-1a1" transform="translate(157.296875 0)"/>
+      <use xlink:href="#FiraSans-Regular-262" transform="translate(211.796875 0)"/>
+      <use xlink:href="#FiraSans-Regular-27d" transform="translate(271.203125 0)"/>
+      <use xlink:href="#FiraSans-Regular-86c" transform="translate(317.90625 0)"/>
+      <use xlink:href="#FiraSans-Regular-2" transform="translate(341.90625 0)"/>
+      <use xlink:href="#FiraSans-Regular-18e" transform="translate(368.40625 0)"/>
+      <use xlink:href="#FiraSans-Regular-1a1" transform="translate(428.203125 0)"/>
+      <use xlink:href="#FiraSans-Regular-1cc" transform="translate(482.703125 0)"/>
+      <use xlink:href="#FiraSans-Regular-26d" transform="translate(534.703125 0)"/>
+      <use xlink:href="#FiraSans-Regular-1a1" transform="translate(570.296875 0)"/>
+      <use xlink:href="#FiraSans-Regular-1a1" transform="translate(624.796875 0)"/>
+      <use xlink:href="#FiraSans-Regular-2" transform="translate(679.296875 0)"/>
+      <use xlink:href="#FiraSans-Regular-808" transform="translate(705.796875 0)"/>
+     </g>
+    </g>
+    <g id="line2d_39">
+     <path d="M 291.562266 153.3775 
+L 299.062266 153.3775 
+L 306.562266 153.3775 
+" style="fill: none; stroke: #3987e5; stroke-width: 1.6; stroke-linecap: square"/>
+    </g>
+    <g id="text_20">
+     <!-- 3 steps, degree 27 -->
+     <g transform="translate(312.562266 156.0025) scale(0.075 -0.075)">
+      <use xlink:href="#FiraSans-Regular-802"/>
+      <use xlink:href="#FiraSans-Regular-2" transform="translate(49.90625 0)"/>
+      <use xlink:href="#FiraSans-Regular-27d" transform="translate(76.40625 0)"/>
+      <use xlink:href="#FiraSans-Regular-28b" transform="translate(123.109375 0)"/>
+      <use xlink:href="#FiraSans-Regular-1a1" transform="translate(157.703125 0)"/>
+      <use xlink:href="#FiraSans-Regular-262" transform="translate(212.203125 0)"/>
+      <use xlink:href="#FiraSans-Regular-27d" transform="translate(271.609375 0)"/>
+      <use xlink:href="#FiraSans-Regular-86c" transform="translate(318.3125 0)"/>
+      <use xlink:href="#FiraSans-Regular-2" transform="translate(342.3125 0)"/>
+      <use xlink:href="#FiraSans-Regular-18e" transform="translate(368.8125 0)"/>
+      <use xlink:href="#FiraSans-Regular-1a1" transform="translate(428.609375 0)"/>
+      <use xlink:href="#FiraSans-Regular-1cc" transform="translate(483.109375 0)"/>
+      <use xlink:href="#FiraSans-Regular-26d" transform="translate(535.109375 0)"/>
+      <use xlink:href="#FiraSans-Regular-1a1" transform="translate(570.703125 0)"/>
+      <use xlink:href="#FiraSans-Regular-1a1" transform="translate(625.203125 0)"/>
+      <use xlink:href="#FiraSans-Regular-2" transform="translate(679.703125 0)"/>
+      <use xlink:href="#FiraSans-Regular-801" transform="translate(706.203125 0)"/>
+      <use xlink:href="#FiraSans-Regular-806" transform="translate(754.703125 0)"/>
+     </g>
+    </g>
+    <g id="line2d_40">
+     <path d="M 387.495469 115.1275 
+L 394.995469 115.1275 
+L 402.495469 115.1275 
+" style="fill: none; stroke: #256abf; stroke-width: 1.6; stroke-linecap: square"/>
+    </g>
+    <g id="text_21">
+     <!-- 4 steps, degree 81 -->
+     <g transform="translate(408.495469 117.7525) scale(0.075 -0.075)">
+      <defs>
+       <path id="FiraSans-Regular-803" d="M 3213 1523 
+L 3213 1056 
+L 2656 1056 
+L 2656 0 
+L 2086 0 
+L 2086 1056 
+L 256 1056 
+L 256 1478 
+L 1542 4346 
+L 2035 4141 
+L 877 1523 
+L 2093 1523 
+L 2144 2675 
+L 2656 2675 
+L 2656 1523 
+L 3213 1523 
+z
+" transform="scale(0.015625)"/>
+       <path id="FiraSans-Regular-807" d="M 2336 2298 
+Q 3238 1933 3238 1146 
+Q 3238 794 3049 515 
+Q 2861 237 2521 80 
+Q 2182 -77 1754 -77 
+Q 1318 -77 985 76 
+Q 653 230 470 505 
+Q 288 781 288 1133 
+Q 288 1530 502 1798 
+Q 717 2067 1133 2246 
+Q 794 2419 630 2665 
+Q 467 2912 467 3245 
+Q 467 3590 649 3840 
+Q 832 4090 1129 4218 
+Q 1427 4346 1766 4346 
+Q 2099 4346 2396 4224 
+Q 2694 4102 2880 3856 
+Q 3066 3610 3066 3264 
+Q 3066 2944 2886 2713 
+Q 2707 2483 2336 2298 
+z
+M 1766 3904 
+Q 1434 3904 1238 3731 
+Q 1043 3558 1043 3238 
+Q 1043 2931 1232 2771 
+Q 1421 2611 1837 2477 
+L 1946 2438 
+Q 2234 2605 2362 2790 
+Q 2490 2976 2490 3245 
+Q 2490 3546 2301 3725 
+Q 2112 3904 1766 3904 
+z
+M 1760 390 
+Q 2157 390 2390 595 
+Q 2624 800 2624 1139 
+Q 2624 1370 2534 1526 
+Q 2445 1683 2246 1801 
+Q 2048 1920 1690 2042 
+L 1530 2099 
+Q 1210 1946 1056 1712 
+Q 902 1478 902 1133 
+Q 902 781 1132 585 
+Q 1363 390 1760 390 
+z
+" transform="scale(0.015625)"/>
+      </defs>
+      <use xlink:href="#FiraSans-Regular-803"/>
+      <use xlink:href="#FiraSans-Regular-2" transform="translate(53.203125 0)"/>
+      <use xlink:href="#FiraSans-Regular-27d" transform="translate(79.703125 0)"/>
+      <use xlink:href="#FiraSans-Regular-28b" transform="translate(126.40625 0)"/>
+      <use xlink:href="#FiraSans-Regular-1a1" transform="translate(161 0)"/>
+      <use xlink:href="#FiraSans-Regular-262" transform="translate(215.5 0)"/>
+      <use xlink:href="#FiraSans-Regular-27d" transform="translate(274.90625 0)"/>
+      <use xlink:href="#FiraSans-Regular-86c" transform="translate(321.609375 0)"/>
+      <use xlink:href="#FiraSans-Regular-2" transform="translate(345.609375 0)"/>
+      <use xlink:href="#FiraSans-Regular-18e" transform="translate(372.109375 0)"/>
+      <use xlink:href="#FiraSans-Regular-1a1" transform="translate(431.90625 0)"/>
+      <use xlink:href="#FiraSans-Regular-1cc" transform="translate(486.40625 0)"/>
+      <use xlink:href="#FiraSans-Regular-26d" transform="translate(538.40625 0)"/>
+      <use xlink:href="#FiraSans-Regular-1a1" transform="translate(574 0)"/>
+      <use xlink:href="#FiraSans-Regular-1a1" transform="translate(628.5 0)"/>
+      <use xlink:href="#FiraSans-Regular-2" transform="translate(683 0)"/>
+      <use xlink:href="#FiraSans-Regular-807" transform="translate(709.5 0)"/>
+      <use xlink:href="#FiraSans-Regular-800" transform="translate(761.59375 0)"/>
+     </g>
+    </g>
+    <g id="line2d_41">
+     <path d="M 387.495469 127.8775 
+L 394.995469 127.8775 
+L 402.495469 127.8775 
+" style="fill: none; stroke: #184f95; stroke-width: 1.6; stroke-linecap: square"/>
+    </g>
+    <g id="text_22">
+     <!-- 5 steps, degree 243 -->
+     <g transform="translate(408.495469 130.5025) scale(0.075 -0.075)">
+      <use xlink:href="#FiraSans-Regular-804"/>
+      <use xlink:href="#FiraSans-Regular-2" transform="translate(50.09375 0)"/>
+      <use xlink:href="#FiraSans-Regular-27d" transform="translate(76.59375 0)"/>
+      <use xlink:href="#FiraSans-Regular-28b" transform="translate(123.296875 0)"/>
+      <use xlink:href="#FiraSans-Regular-1a1" transform="translate(157.890625 0)"/>
+      <use xlink:href="#FiraSans-Regular-262" transform="translate(212.390625 0)"/>
+      <use xlink:href="#FiraSans-Regular-27d" transform="translate(271.796875 0)"/>
+      <use xlink:href="#FiraSans-Regular-86c" transform="translate(318.5 0)"/>
+      <use xlink:href="#FiraSans-Regular-2" transform="translate(342.5 0)"/>
+      <use xlink:href="#FiraSans-Regular-18e" transform="translate(369 0)"/>
+      <use xlink:href="#FiraSans-Regular-1a1" transform="translate(428.796875 0)"/>
+      <use xlink:href="#FiraSans-Regular-1cc" transform="translate(483.296875 0)"/>
+      <use xlink:href="#FiraSans-Regular-26d" transform="translate(535.296875 0)"/>
+      <use xlink:href="#FiraSans-Regular-1a1" transform="translate(570.890625 0)"/>
+      <use xlink:href="#FiraSans-Regular-1a1" transform="translate(625.390625 0)"/>
+      <use xlink:href="#FiraSans-Regular-2" transform="translate(679.890625 0)"/>
+      <use xlink:href="#FiraSans-Regular-801" transform="translate(706.390625 0)"/>
+      <use xlink:href="#FiraSans-Regular-803" transform="translate(753.1875 0)"/>
+      <use xlink:href="#FiraSans-Regular-802" transform="translate(804.6875 0)"/>
+     </g>
+    </g>
+    <g id="line2d_42">
+     <path d="M 387.495469 140.6275 
+L 394.995469 140.6275 
+L 402.495469 140.6275 
+" style="fill: none; stroke: #0d366b; stroke-width: 1.6; stroke-linecap: square"/>
+    </g>
+    <g id="text_23">
+     <!-- 6 steps, degree 729 -->
+     <g transform="translate(408.495469 143.2525) scale(0.075 -0.075)">
+      <defs>
+       <path id="FiraSans-Regular-805" d="M 1971 2816 
+Q 2298 2816 2566 2662 
+Q 2835 2509 2995 2201 
+Q 3155 1894 3155 1453 
+Q 3155 998 2972 649 
+Q 2790 301 2480 112 
+Q 2170 -77 1792 -77 
+Q 1043 -77 697 476 
+Q 352 1030 352 2010 
+Q 352 2707 547 3235 
+Q 742 3763 1107 4054 
+Q 1472 4346 1971 4346 
+Q 2458 4346 2854 4083 
+L 2624 3693 
+Q 2323 3878 1965 3878 
+Q 1504 3878 1235 3436 
+Q 966 2995 941 2253 
+Q 1338 2816 1971 2816 
+z
+M 1792 390 
+Q 2163 390 2361 672 
+Q 2560 954 2560 1434 
+Q 2560 2349 1869 2349 
+Q 1587 2349 1350 2192 
+Q 1114 2035 947 1760 
+Q 966 1056 1168 723 
+Q 1370 390 1792 390 
+z
+" transform="scale(0.015625)"/>
+      </defs>
+      <use xlink:href="#FiraSans-Regular-805"/>
+      <use xlink:href="#FiraSans-Regular-2" transform="translate(53.296875 0)"/>
+      <use xlink:href="#FiraSans-Regular-27d" transform="translate(79.796875 0)"/>
+      <use xlink:href="#FiraSans-Regular-28b" transform="translate(126.5 0)"/>
+      <use xlink:href="#FiraSans-Regular-1a1" transform="translate(161.09375 0)"/>
+      <use xlink:href="#FiraSans-Regular-262" transform="translate(215.59375 0)"/>
+      <use xlink:href="#FiraSans-Regular-27d" transform="translate(275 0)"/>
+      <use xlink:href="#FiraSans-Regular-86c" transform="translate(321.703125 0)"/>
+      <use xlink:href="#FiraSans-Regular-2" transform="translate(345.703125 0)"/>
+      <use xlink:href="#FiraSans-Regular-18e" transform="translate(372.203125 0)"/>
+      <use xlink:href="#FiraSans-Regular-1a1" transform="translate(432 0)"/>
+      <use xlink:href="#FiraSans-Regular-1cc" transform="translate(486.5 0)"/>
+      <use xlink:href="#FiraSans-Regular-26d" transform="translate(538.5 0)"/>
+      <use xlink:href="#FiraSans-Regular-1a1" transform="translate(574.09375 0)"/>
+      <use xlink:href="#FiraSans-Regular-1a1" transform="translate(628.59375 0)"/>
+      <use xlink:href="#FiraSans-Regular-2" transform="translate(683.09375 0)"/>
+      <use xlink:href="#FiraSans-Regular-806" transform="translate(709.59375 0)"/>
+      <use xlink:href="#FiraSans-Regular-801" transform="translate(752.5 0)"/>
+      <use xlink:href="#FiraSans-Regular-808" transform="translate(801 0)"/>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p46ecb93ff0">
+   <rect x="34.43875" y="27.236" width="444.90125" height="137.504"/>
+  </clipPath>
+ </defs>
+</svg>

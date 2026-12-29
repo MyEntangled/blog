@@ -39,7 +39,7 @@
   },
   "duong2022qnas": {
     "authors": "Trong Duong, Sang Truong, Minh Tam, Bao Bach, Ju-Young Ryu, and June-Koo Kevin Rhee",
-    "title": "Quantum neural architecture search with quantum circuits metric and bayesian optimization",
+    "title": "Quantum neural architecture search with quantum circuits metric and Bayesian optimization",
     "venue": "ICML 2022 AI for Science Workshop",
     "year": "2022",
     "url": "https://arxiv.org/abs/2206.14115"

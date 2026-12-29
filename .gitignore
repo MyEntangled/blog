@@ -5,3 +5,4 @@ node_modules/
 *.log
 /content/posts/error-correction-thresholds.md
 /content/posts/welcome-to-myentangled.md
+__pycache__/

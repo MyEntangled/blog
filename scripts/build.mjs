@@ -2,6 +2,7 @@ import { existsSync } from "node:fs";
 import { mkdir, readFile, readdir, rm, stat, writeFile, copyFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { buildQsp } from "./qsp.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const contentDir = path.join(root, "content");
@@ -31,18 +32,26 @@ async function main() {
   const items = [...posts, ...pages];
   const bySlug = buildSlugIndex(items);
 
+  // The QSP field guide is the landing page ("/") and lives under /qsp/. It is built first, because
+  // posts with "format: guide" are rendered with the guide's own markup (see scripts/qsp.mjs).
+  const guide = await buildQsp({
+    root, distDir, site, layout, withBase, errors,
+    posts: posts.map((post) => ({ slug: post.slug, title: post.title, url: post.url }))
+  });
+
   for (const item of items) {
-    renderContentItem(item, { site, references, bySlug });
+    renderContentItem(item, { site, references, bySlug, guide });
   }
+  guide.finish();
 
   validateInternalAnchors(items, bySlug);
   addBacklinks(items, bySlug);
 
-  await writeHomePage({ site, posts });
   await writePostIndex({ site, posts });
   await writeSearchPage({ site });
   await writeContentPages({ site, items });
-  await writeFeeds({ site, posts, pages });
+  await writeRedirects({ site, items });
+  await writeFeeds({ site, posts, pages, guide });
   await writeNotFound({ site });
 
   if (warnings.length) {
@@ -53,7 +62,7 @@ async function main() {
     throw new Error(`Build failed:\n${errors.map((error) => `- ${error}`).join("\n")}`);
   }
 
-  console.log(`Built ${items.length} content pages into ${relative(distDir)}.`);
+  console.log(`Built ${items.length} blog pages and ${guide.urls.length} guide pages into ${relative(distDir)}.`);
 }
 
 async function readJson(filePath, fallback) {
@@ -75,7 +84,8 @@ function normalizeSite(site) {
     url: String(site.url || "").replace(/\/$/, ""),
     basePath,
     repo: site.repo || "",
-    nav: Array.isArray(site.nav) ? site.nav : []
+    nav: Array.isArray(site.nav) ? site.nav : [],
+    redirects: site.redirects || {}
   };
 }
 
@@ -141,6 +151,7 @@ async function readContent(dir, type) {
       tags: arrayValue(parsed.data.tags),
       draft: Boolean(parsed.data.draft),
       math: Boolean(parsed.data.math),
+      format: String(parsed.data.format || ""),
       body: parsed.body.trim(),
       url: type === "post" ? `/posts/${slug}/` : `/${slug}/`
     });
@@ -209,6 +220,20 @@ function buildSlugIndex(items) {
 }
 
 function renderContentItem(item, context) {
+  // Posts that belong to the QSP guide use its markup: KaTeX at build time, figures, links to guide pages.
+  if (item.format === "guide") {
+    const out = context.guide.renderPost(item);
+    item.html = out.html;
+    item.toc = out.toc;
+    item.headingIdSet = out.headingIds;
+    item.internalLinks = [];
+    item.hasMath = false;
+    item.head = out.head;
+    item.readingTime = readingTime(out.text);
+    item.text = plainText(out.text);
+    return;
+  }
+
   const ctx = {
     ...context,
     item,
@@ -458,10 +483,17 @@ function renderCitationGroup(keys, ctx) {
       ctx.citationIndex.set(key, ctx.citations.length + 1);
       ctx.citations.push(key);
     }
-    const number = ctx.citationIndex.get(key);
-    return `<a class="citation" href="#ref-${escapeAttr(key)}" id="cite-${escapeAttr(key)}">[${number}]</a>`;
+    return `<a class="citation" href="#ref-${escapeAttr(key)}">${escapeHtml(citationLabel(ctx.references[key]))}</a>`;
   });
-  return links.join(" ");
+  return `(${links.join("; ")})`;
+}
+
+// "Nielsen and Chuang 2010", "Fowler et al. 2012": the label of an author-year citation.
+function citationLabel(ref) {
+  const names = String(ref.authors || "").split(/,\s*(?:and\s+)?|\s+and\s+/).map((name) => name.trim()).filter(Boolean);
+  const surname = (name) => name.split(/\s+/).pop();
+  const who = names.length === 0 ? String(ref.title || "").split(" ").slice(0, 3).join(" ") : names.length === 1 ? surname(names[0]) : names.length === 2 ? `${surname(names[0])} and ${surname(names[1])}` : `${surname(names[0])} et al.`;
+  return `${who} ${ref.year || ""}`.trim();
 }
 
 function renderFootnoteRef(rawId, ctx) {
@@ -615,14 +647,17 @@ function renderDirective(directive, ctx) {
     const affiliation = directive.attrs.affiliation || "";
     const location = directive.attrs.location || "";
     const links = parseCvLinks(directive.attrs.links || "");
+    const art = PAGE_ICONS[ctx.item.slug];
+    ctx.item.hasProfile = true;
     return `<section class="cv-profile">
-      <div class="cv-photo-wrap"><img class="cv-photo" src="${escapeAttr(image)}" alt="${escapeAttr(name)} profile picture" loading="eager" decoding="async"></div>
+      <div class="cv-photo-wrap"><img class="cv-photo" src="${escapeAttr(image)}" alt="Portrait of ${escapeAttr(name)}" loading="eager" decoding="async"></div>
       <div class="cv-profile-body">
         <h1>${escapeHtml(name)}</h1>
         ${title ? `<p class="cv-role">${escapeHtml(title)}</p>` : ""}
-        ${affiliation || location ? `<p class="cv-affiliation">${[affiliation, location].filter(Boolean).map(escapeHtml).join(" &middot; ")}</p>` : ""}
+        ${affiliation || location ? `<p class="cv-affiliation">${[affiliation, location].filter(Boolean).map(escapeHtml).join(", ")}</p>` : ""}
         ${links.length ? `<div class="cv-link-grid">${links.map((link) => renderCvLink(link)).join("")}</div>` : ""}
       </div>
+      ${art ? renderNina(ctx.site, art.icon, art.wash, "profile-nina", 150, 150) : ""}
     </section>`;
   }
 
@@ -639,11 +674,14 @@ function renderDirective(directive, ctx) {
     const location = directive.attrs.location || metaParts.location;
     const time = directive.attrs.time || metaParts.time;
     const details = parseEducationDetails(directive.attrs.details || directive.attrs.detail || "");
+    // A line of the timeline: the years in the margin, then the degree, the school and the place.
     return `<article class="cv-education-card">
-      ${location || time ? `<div class="cv-card-meta">${location ? `<span>${renderInline(location, ctx)}</span>` : "<span></span>"}${time ? `<span>${renderInline(time, ctx)}</span>` : ""}</div>` : ""}
-      <h3>${renderInline(degree, ctx)}</h3>
-      <p class="cv-school">${renderInline(school, ctx)}</p>
-      ${details.length ? `<div class="cv-education-details">${details.map((detail) => `<p>${renderInline(detail, ctx)}</p>`).join("")}</div>` : ""}
+      <p class="cv-when">${time ? renderInline(time, ctx) : ""}</p>
+      <div class="cv-what">
+        <h4>${renderInline(degree, ctx)}</h4>
+        <p class="cv-school">${renderInline(school, ctx)}${location ? `<span class="cv-where">${renderInline(location, ctx)}</span>` : ""}</p>
+        ${details.length ? `<div class="cv-education-details">${details.map((detail) => `<p>${renderInline(detail, ctx)}</p>`).join("")}</div>` : ""}
+      </div>
     </article>`;
   }
 
@@ -724,8 +762,9 @@ function renderFootnotes(ctx) {
 
 function renderReferences(ctx) {
   if (!ctx.citations.length) return "";
-  const refs = ctx.citations.map((key) => renderReferenceItem(key, ctx, "ref")).join("");
-  return `<section class="references" aria-labelledby="references-heading"><h2 id="references-heading">References</h2><ol>${refs}</ol></section>`;
+  const sorted = [...ctx.citations].sort((a, b) => citationLabel(ctx.references[a] || {}).localeCompare(citationLabel(ctx.references[b] || {})));
+  const refs = sorted.map((key) => renderReferenceItem(key, ctx, "ref")).join("");
+  return `<section class="references" aria-labelledby="references-heading"><h2 id="references-heading">References</h2><ul class="reflist">${refs}</ul></section>`;
 }
 
 function renderReferenceItem(key, ctx, idPrefix) {
@@ -770,83 +809,90 @@ function addBacklinks(items, bySlug) {
   }
 }
 
-async function writeHomePage({ site, posts }) {
-  const latest = posts.slice(0, 4);
-  const content = `
-    <main id="main">
-      <section class="hero wrap">
-        <div class="hero-copy">
-          <p class="eyebrow">Quantum computing research notebook</p>
-          <h1>${escapeHtml(site.title)}</h1>
-          <p>${escapeHtml(site.description)}</p>
-          <div class="hero-actions">
-            <a class="button primary" href="${withBase("/posts/", site)}">Read posts</a>
-            <a class="button secondary" href="${withBase("/search/", site)}">Search notes</a>
-          </div>
-        </div>
-        <div class="hero-media">
-          <img src="${withBase("/media/nina.png", site)}" alt="Nina, the MyEntangled raccoon" loading="eager" decoding="async">
-        </div>
-      </section>
-      <section class="section">
-        <div class="wrap">
-          <div class="section-header">
-            <h2>Latest Notes</h2>
-            <a href="${withBase("/posts/", site)}">All posts</a>
-          </div>
-          <div class="post-grid">
-            ${latest.map((post) => renderPostCard(post, site)).join("")}
-          </div>
-        </div>
-      </section>
-    </main>`;
+// Small raccoon illustrations (public/ornaments/) shown next to the titles of some pages.
+const PAGE_ICONS = {
+  about: { icon: "nina-wave.webp", wash: "teal" }
+};
 
-  await writePage("/", layout({ site, title: site.title, description: site.description, url: "/", active: "/", content }));
+// A raccoon illustration on a watercolor wash (both in public/ornaments/).
+function renderNina(site, icon, wash, className, width, height) {
+  return `<span class="nina-art wash-${escapeAttr(wash)}"><img class="${escapeAttr(className)}" src="${withBase(`/ornaments/${icon}`, site)}" alt="" width="${width}" height="${height}"></span>`;
+}
+
+function renderListingHeader({ site, kicker = "", title, text = "", icon = "", wash = "teal" }) {
+  return `<header class="listing-header${icon ? " has-icon" : ""}">
+        <div class="listing-copy">
+          ${kicker ? `<p class="kicker">${escapeHtml(kicker)}</p>` : ""}
+          <h1 class="listing-title">${escapeHtml(title)}</h1>
+          ${text ? `<p class="listing-text">${escapeHtml(text)}</p>` : ""}
+        </div>
+        ${icon ? renderNina(site, icon, wash, "listing-nina", 180, 180) : ""}
+      </header>`;
 }
 
 async function writePostIndex({ site, posts }) {
+  // A dated index, one section per year, newest first.
+  const years = [];
+  for (const post of posts) {
+    const year = String(post.date).slice(0, 4);
+    if (!years.length || years[years.length - 1].year !== year) years.push({ year, posts: [] });
+    years[years.length - 1].posts.push(post);
+  }
   const content = `
     <main id="main" class="listing">
-      <header class="listing-header">
-        <h1 class="listing-title">Posts</h1>
-        <p class="muted">Research notes, derivations, paper trails, and implementation sketches.</p>
-      </header>
-      <div class="post-list">
-        ${posts.map((post) => renderPostCard(post, site)).join("")}
-      </div>
+      ${renderListingHeader({
+        site,
+        title: "Posts",
+        text: "Research notes, derivations, comments on papers, and sketches of implementations.",
+        icon: "nina-read.webp",
+        wash: "blue"
+      })}
+      ${years.map(({ year, posts: list }) => `<section class="post-year" aria-labelledby="year-${escapeAttr(year)}">
+        <h2 class="post-year-title" id="year-${escapeAttr(year)}">${escapeHtml(year)}</h2>
+        <ol class="post-index">${list.map((post) => renderPostCard(post, site)).join("")}</ol>
+      </section>`).join("")}
     </main>`;
-  await writePage("/posts/", layout({ site, title: `Posts | ${site.title}`, description: "All posts.", url: "/posts/", active: "/posts/", content }));
+  await writePage("/posts/", layout({ site, title: `Posts | ${site.title}`, description: "All posts.", url: "/posts/", active: "/posts/", content, bodyClass: "page-posts" }));
 }
 
 async function writeSearchPage({ site }) {
   const content = `
     <main id="main" class="listing" data-search>
-      <header class="listing-header">
-        <h1 class="listing-title">Search</h1>
-        <p class="muted">Search titles, summaries, tags, and note text.</p>
-      </header>
+      ${renderListingHeader({
+        site,
+        title: "Search",
+        text: "Search the titles, summaries, tags and texts of the posts, the pages and the QSP guide.",
+        icon: "nina-search.webp",
+        wash: "ochre"
+      })}
       <section class="search-box">
         <label id="search-label" for="search-input">Search query</label>
-        <input id="search-input" type="search" autocomplete="off" placeholder="Try few keywords here.">
+        <input id="search-input" type="search" autocomplete="off" placeholder="Try a few keywords here.">
         <p class="muted" data-search-status>Loading search index...</p>
       </section>
-      <div class="post-list" data-search-results></div>
+      <ol class="result-list" data-search-results></ol>
     </main>`;
-  await writePage("/search/", layout({ site, title: `Search | ${site.title}`, description: "Search the research notebook.", url: "/search/", active: "/search/", content }));
+  await writePage("/search/", layout({ site, title: `Search | ${site.title}`, description: "Search the blog and the QSP guide.", url: "/search/", active: "/search/", content, bodyClass: "page-search" }));
 }
 
 async function writeContentPages({ site, items }) {
   for (const item of items) {
     const isPost = item.type === "post";
-    const header = `
-      <header class="article-header">
-        <div class="post-meta">
-          ${isPost ? `<time datetime="${escapeAttr(item.date)}">${escapeHtml(formatDate(item.date))}</time><span>&middot;</span>` : ""}
-          <span>${item.readingTime} min read</span>
+    const art = isPost ? null : PAGE_ICONS[item.slug] || null;
+    // A page that opens with a profile has the name as its title.
+    const header = item.hasProfile ? "" : `
+      <header class="article-header${art ? " has-icon" : ""}">
+        <div class="article-header-copy">
+          <div class="post-meta">
+            ${isPost ? `<time datetime="${escapeAttr(item.date)}">${escapeHtml(formatDate(item.date))}</time>` : ""}
+            <span class="read-time">${item.readingTime} min read</span>
+          </div>
+          <h1 class="page-title">${escapeHtml(item.title)}</h1>
+          ${item.summary ? `<p class="summary">${escapeHtml(item.summary)}</p>` : ""}
+          ${item.format === "guide" ? `<p class="guide-post-note">This post belongs to the <a href="${withBase("/", site)}">QSP guide</a>.</p>` : ""}
+          ${isPost ? renderTags(item, site) : ""}
         </div>
-        <h1 class="page-title">${escapeHtml(item.title)}</h1>
-        ${item.summary ? `<p class="summary">${escapeHtml(item.summary)}</p>` : ""}
-        ${isPost ? renderTags(item, site) : ""}
+        ${art ? renderNina(site, art.icon, art.wash, "header-nina", 150, 150) : ""}
       </header>`;
 
     const content = `
@@ -865,19 +911,46 @@ async function writeContentPages({ site, items }) {
       url: item.url,
       active: isPost ? "/posts/" : item.url,
       content,
-      hasMath: item.hasMath
+      hasMath: item.hasMath,
+      head: item.head || "",
+      bodyClass: `${isPost ? "page-post" : "page-static"}${item.format === "guide" ? " page-guide-post" : ""}`
     }));
   }
 }
 
-async function writeFeeds({ site, posts, pages }) {
+// Addresses that are no longer pages of their own ("redirects" in data/site.json): each one sends
+// visitors to the page, or to the section of a page, that replaced it.
+async function writeRedirects({ site, items }) {
+  for (const [from, to] of Object.entries(site.redirects)) {
+    const [url, anchor = ""] = to.split("#");
+    const page = items.find((item) => item.url === url);
+    if (!page || (anchor && !page.headingIdSet.has(anchor))) {
+      errors.push(`The redirect from "${from}" leads to "${to}", which does not exist.`);
+      continue;
+    }
+    const target = withBase(to, site);
+    await writePage(from, `<!doctype html>
+<html lang="${escapeAttr(site.language)}">
+<head>
+  <meta charset="utf-8">
+  <title>${escapeHtml(`${page.title} | ${site.title}`)}</title>
+  <link rel="canonical" href="${escapeAttr(absoluteUrl(url, site))}">
+  <meta http-equiv="refresh" content="0; url=${escapeAttr(target)}">
+</head>
+<body><p>This page is now a section of <a href="${escapeAttr(target)}">${escapeHtml(page.title)}</a>.</p></body>
+</html>`);
+  }
+}
+
+async function writeFeeds({ site, posts, pages, guide }) {
   const now = new Date().toISOString();
   const allUrls = [
     "/",
     "/posts/",
     "/search/",
     ...posts.map((post) => post.url),
-    ...pages.map((page) => page.url)
+    ...pages.map((page) => page.url),
+    ...guide.urls
   ];
 
   const rss = `<?xml version="1.0" encoding="UTF-8" ?>
@@ -913,7 +986,7 @@ ${allUrls.map((url) => `  <url><loc>${escapeXml(absoluteUrl(url, site))}</loc></
     readingTime: item.readingTime,
     tags: item.tags,
     search: `${item.title} ${item.summary} ${item.tags.join(" ")} ${item.text}`.toLowerCase()
-  }));
+  })).concat(guide.searchEntries);
 
   await writeFile(path.join(distDir, "rss.xml"), rss.trim());
   await writeFile(path.join(distDir, "sitemap.xml"), sitemap.trim());
@@ -923,17 +996,20 @@ ${allUrls.map((url) => `  <url><loc>${escapeXml(absoluteUrl(url, site))}</loc></
 
 async function writeNotFound({ site }) {
   const content = `
-    <main id="main" class="listing">
-      <header class="listing-header">
-        <h1 class="listing-title">Page Not Found</h1>
-        <p class="muted">That note does not exist yet, or the link has moved.</p>
-      </header>
+    <main id="main" class="listing not-found">
+      ${renderListingHeader({
+        site,
+        title: "Page not found",
+        text: "This page does not exist, or it has moved.",
+        icon: "nina-search.webp",
+        wash: "mauve"
+      })}
       <p><a class="button primary" href="${withBase("/", site)}">Go home</a></p>
     </main>`;
-  await writeFile(path.join(distDir, "404.html"), layout({ site, title: `404 | ${site.title}`, description: "Page not found.", url: "/404.html", active: "", content }));
+  await writeFile(path.join(distDir, "404.html"), layout({ site, title: `404 | ${site.title}`, description: "Page not found.", url: "/404.html", active: "", content, bodyClass: "page-404" }));
 }
 
-function layout({ site, title, description, url, active, content, hasMath = false }) {
+function layout({ site, title, description, url, active, content, hasMath = false, head = "", bodyClass = "" }) {
   const canonical = absoluteUrl(url, site);
   const mathScripts = hasMath ? `
     <script>
@@ -949,6 +1025,7 @@ function layout({ site, title, description, url, active, content, hasMath = fals
       };
     </script>
     <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>` : "";
+  const preloadFont = (file) => `<link rel="preload" href="${withBase(`/fonts/${file}`, site)}" as="font" type="font/woff2" crossorigin>`;
 
   return `<!doctype html>
 <html lang="${escapeAttr(site.language)}">
@@ -957,44 +1034,48 @@ function layout({ site, title, description, url, active, content, hasMath = fals
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${escapeHtml(title)}</title>
   <meta name="description" content="${escapeAttr(description)}">
-  <meta name="theme-color" content="#f9faf9">
+  <meta name="theme-color" content="#fcfcfb">
   <link rel="canonical" href="${escapeAttr(canonical)}">
   <meta property="og:title" content="${escapeAttr(title)}">
   <meta property="og:description" content="${escapeAttr(description)}">
   <meta property="og:type" content="website">
   <meta property="og:url" content="${escapeAttr(canonical)}">
-  <meta property="og:image" content="${escapeAttr(absoluteUrl("/favicon.svg", site))}">
-  <link rel="icon" href="${withBase("/favicon.svg", site)}" type="image/svg+xml">
-  <link rel="alternate icon" href="${withBase("/favicon_transparent.svg", site)}" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="${withBase("/favicon.svg", site)}">
+  <meta property="og:image" content="${escapeAttr(absoluteUrl("/media/nina-psi.png", site))}">
+  <link rel="icon" href="${withBase("/nina-icon-32.png", site)}" type="image/png" sizes="32x32">
+  <link rel="icon" href="${withBase("/nina-icon-192.png", site)}" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="${withBase("/apple-touch-icon.png", site)}">
   <link rel="alternate" href="${withBase("/rss.xml", site)}" type="application/rss+xml" title="${escapeAttr(site.title)}">
+  ${preloadFont("fira-sans-latin-400-normal.woff2")}
+  ${preloadFont("fira-sans-latin-600-normal.woff2")}
+  ${head}
   <link rel="stylesheet" href="${withBase("/styles/site.css", site)}">
   <script>window.__BLOG_BASE_PATH__ = ${JSON.stringify(site.basePath)};</script>
   <script defer src="${withBase("/scripts/site.js", site)}"></script>
   ${mathScripts}
 </head>
-<body>
+<body${bodyClass ? ` class="${escapeAttr(bodyClass)}"` : ""}>
   <a class="skip-link" href="#main">Skip to content</a>
-  ${renderHeader(site, active)}
+  ${renderHeader(site, active, url)}
   ${content}
   ${renderFooter(site)}
 </body>
 </html>`;
 }
 
-function renderHeader(site, active) {
+function renderHeader(site, active, url) {
   const nav = site.nav.map((item) => {
-    return `<a href="${withBase(item.href, site)}">${escapeHtml(item.label)}</a>`;
+    const current = item.href === url ? ' aria-current="page"' : item.href === active ? ' aria-current="true"' : "";
+    return `<a href="${withBase(item.href, site)}"${current}>${escapeHtml(item.label)}</a>`;
   }).join("");
 
   return `<header class="site-header">
     <div class="header-inner">
       <a class="brand" href="${withBase("/", site)}" aria-label="${escapeAttr(site.title)} home">
-        <span>${escapeHtml(site.title)}</span>
+        <img class="brand-mark" src="${withBase("/ornaments/nina-face.webp", site)}" alt="" width="46" height="46">
+        <span class="brand-name">${escapeHtml(site.title)}</span>
       </a>
       <nav class="nav" aria-label="Primary navigation">
         ${nav}
-        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle color theme">&#9680;</button>
       </nav>
     </div>
   </header>`;
@@ -1003,19 +1084,22 @@ function renderHeader(site, active) {
 function renderFooter(site) {
   return `<footer class="site-footer">
     <div class="footer-inner">
-      <span>&copy; ${new Date().getUTCFullYear()} ${escapeHtml(site.author)}</span>
-      <span><a href="${withBase("/rss.xml", site)}">RSS</a>${site.repo ? ` &middot; <a href="${escapeAttr(site.repo)}">Source</a>` : ""}</span>
+      <span class="footer-copy">&copy; ${new Date().getUTCFullYear()} ${escapeHtml(site.author)}</span>
+      <span class="footer-links"><a href="${withBase("/rss.xml", site)}">RSS</a>${site.repo ? `<a href="${escapeAttr(site.repo)}">Source</a>` : ""}</span>
     </div>
   </footer>`;
 }
 
+// One entry of the dated index on /posts/: the day in the margin, then title, summary and tags.
 function renderPostCard(post, site) {
-  return `<article class="post-card">
-    <div class="post-meta"><time datetime="${escapeAttr(post.date)}">${escapeHtml(formatDate(post.date))}</time><span>&middot;</span><span>${post.readingTime} min read</span></div>
-    <h3><a href="${withBase(post.url, site)}">${escapeHtml(post.title)}</a></h3>
-    ${post.summary ? `<p>${escapeHtml(post.summary)}</p>` : ""}
-    ${renderTags(post, site)}
-  </article>`;
+  return `<li class="post-entry">
+    <time class="post-day" datetime="${escapeAttr(post.date)}">${escapeHtml(formatDay(post.date))}</time>
+    <article class="post-entry-body">
+      <h3><a href="${withBase(post.url, site)}">${escapeHtml(post.title)}</a></h3>
+      ${post.summary ? `<p class="post-summary">${escapeHtml(post.summary)}</p>` : ""}
+      <div class="post-foot"><span class="read-time">${post.readingTime} min read</span>${renderTags(post, site)}</div>
+    </article>
+  </li>`;
 }
 
 function renderTags(item, site) {
@@ -1024,8 +1108,8 @@ function renderTags(item, site) {
 }
 
 function renderSidePanel(item, site) {
-  const toc = item.toc.length ? `<nav class="toc" aria-labelledby="toc-heading"><h2 id="toc-heading">On This Page</h2><ol>${item.toc.map((heading) => `<li><a href="#${escapeAttr(heading.id)}">${escapeHtml(heading.text)}</a></li>`).join("")}</ol></nav>` : "";
-  const related = item.backlinks.length ? `<section class="aside-box" aria-labelledby="related-heading"><h2 id="related-heading">Linked Here</h2><ul>${item.backlinks.map((backlink) => `<li><a href="${withBase(backlink.url, site)}">${escapeHtml(backlink.title)}</a></li>`).join("")}</ul></section>` : "";
+  const toc = item.toc.length ? `<nav class="toc" aria-labelledby="toc-heading"><h2 id="toc-heading">On this page</h2><ol>${item.toc.map((heading) => `<li><a href="#${escapeAttr(heading.id)}">${escapeHtml(heading.text)}</a></li>`).join("")}</ol></nav>` : "";
+  const related = item.backlinks.length ? `<section class="aside-box" aria-labelledby="related-heading"><h2 id="related-heading">Linked here</h2><ul>${item.backlinks.map((backlink) => `<li><a href="${withBase(backlink.url, site)}">${escapeHtml(backlink.title)}</a></li>`).join("")}</ul></section>` : "";
   return `<aside class="side-panel">${toc}${related}</aside>`;
 }
 
@@ -1078,16 +1162,25 @@ function slugify(value) {
     .replace(/^-+|-+$/g, "");
 }
 
+// Tag names from slugs; acronyms stay in capitals ("qsp" is shown as "QSP").
+const ACRONYMS = new Set(["qsp", "qsvt", "qec", "qft", "lbm", "cfd", "pde", "lcu"]);
+
 function titleFromSlug(slug) {
   return String(slug || "")
     .split("-")
     .filter(Boolean)
-    .map((part) => part.charAt(0).toUpperCase() + part.slice(1))
+    .map((part) => (ACRONYMS.has(part) ? part.toUpperCase() : part.charAt(0).toUpperCase() + part.slice(1)))
     .join(" ");
 }
 
 function formatDate(date) {
-  return new Intl.DateTimeFormat("en", { year: "numeric", month: "short", day: "numeric" }).format(new Date(`${date}T00:00:00Z`));
+  return new Intl.DateTimeFormat("en", { year: "numeric", month: "short", day: "numeric", timeZone: "UTC" }).format(new Date(`${date}T00:00:00Z`));
+}
+
+// Day and month only, for the margin of the posts index ("1 Dec").
+function formatDay(date) {
+  const d = new Date(`${date}T00:00:00Z`);
+  return `${d.getUTCDate()} ${new Intl.DateTimeFormat("en", { month: "short", timeZone: "UTC" }).format(d)}`;
 }
 
 function readingTime(markdown) {
