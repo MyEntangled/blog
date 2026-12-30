@@ -1,10 +1,17 @@
 /* MyEntangled: one light theme for the blog and the QSP field guide.
 
-   The idea is a field notebook that Nina keeps: plain paper, dark ink for the text, watercolour
-   pigments that mark the five stages of the guide, and handwriting only for notes. Her paw prints
-   mark the current page and serve as dividers; on a divider they sit at the Chebyshev nodes, so the
-   steps become shorter towards the two ends. Motion is limited to the drawing of the curve on the
-   landing page and to small changes of colour.
+   The idea is a field notebook: plain paper, dark ink for the text, watercolour pigments that mark
+   the five stages of the guide, and handwriting only for notes. A divider is a row of dots at the
+   Chebyshev nodes, which crowd towards the two ends.
+
+   There are two versions. The standard version has no pictures of Nina the raccoon, except the small
+   icon next to the name of the blog. A reader who clicks on this icon three times gets the raccoon
+   version, and Nina winks (src/scripts/site.js). There, <html> has the attribute data-ui="raccoon",
+   the pictures are visible, and Nina's paw prints mark the current page and form the dividers. Every
+   rule that starts with [data-ui="raccoon"] is only for this version.
+
+   Motion is limited to the drawing of the curve on the landing page, Nina's wink and small changes of
+   colour.
 
    Fonts: Fira Sans for headings and text, Caveat for the few hand-written notes.
    Both are self-hosted in /fonts.
@@ -101,7 +108,7 @@
   --graphite: #59656b;
   --pencil: #d5dcdf;
   --pencil-soft: #e7ebec;
-  --mud: #978c83;            /* Nina's tracks */
+  --mud: #978c83;            /* dividers, Nina's tracks */
 
   /* pigments outside the stages */
   --viridian: #2b6566;       /* links and the main button */
@@ -123,6 +130,13 @@
   --pad: 1.5rem;
   --cut: 14px 19px 13px 20px / 18px 13px 20px 14px;   /* corners cut by hand */
   --ease-spring: cubic-bezier(0.2, 0, 0, 1);
+
+  /* the divider: dots at the Chebyshev nodes */
+  --trail: url("../ornaments/dots.svg");
+}
+
+[data-ui="raccoon"] {
+  --trail: url("../ornaments/tracks.svg");
 }
 
 /* the stage pigments: the same hues as the figures and the watercolours */
@@ -277,14 +291,20 @@ b {
   width: 1px;
 }
 
+/* ------------------------------------------------------------------ the two versions */
+/* Pictures of Nina have the class raccoon-only. Those with loading="lazy" are not downloaded while hidden. */
+:root:not([data-ui="raccoon"]) .raccoon-only {
+  display: none;
+}
+
 /* ------------------------------------------------------------------ ornaments */
-/* Nina's tracks: a divider and the end of every page */
+/* a divider, and the end of every page */
 hr,
 .trail,
 .site-footer::before {
   background-color: var(--mud);
-  -webkit-mask: url("../ornaments/tracks.svg") center / contain no-repeat;
-  mask: url("../ornaments/tracks.svg") center / contain no-repeat;
+  -webkit-mask: var(--trail) center / contain no-repeat;
+  mask: var(--trail) center / contain no-repeat;
 }
 
 hr {
@@ -415,17 +435,44 @@ hr {
   display: inline-flex;
   flex: none;
   gap: 0.6rem;
+  -webkit-tap-highlight-color: transparent;
   text-decoration: none;
+  touch-action: manipulation; /* two quick taps do not zoom */
+  -webkit-user-select: none;
+  user-select: none;
 }
 
 .brand:hover {
   color: var(--ink);
 }
 
+/* the small raccoon: three clicks or taps switch between the two versions */
 .brand-mark {
-  height: auto;
-  transition: transform 320ms var(--ease-spring);
+  display: block;
+  position: relative;
+  transform-origin: 50% 92%; /* she tilts her head from the neck */
   width: 44px;
+}
+
+/* room for a finger around the icon */
+.brand-mark::after {
+  content: "";
+  inset: -5px -8px;
+  position: absolute;
+}
+
+.brand-face {
+  display: block;
+  height: auto;
+  width: 100%;
+}
+
+/* the wink: a strip of eight drawings of the part of the face that moves, visible one after the other */
+.brand-wink {
+  background: url("../ornaments/nina-face-wink.webp") 0 0 / 800% 100% no-repeat;
+  inset: 0;
+  opacity: 0;
+  position: absolute;
 }
 
 .brand-name {
@@ -462,24 +509,26 @@ hr {
   color: var(--ink);
 }
 
-/* a paw print under the current page */
-.nav a::after {
-  background: var(--mud);
-  bottom: -0.32rem;
+/* a line under the current page */
+.nav a[aria-current]::after {
+  background: var(--quinacridone);
+  bottom: 0.32rem;
   content: "";
+  height: 2px;
+  left: 0;
+  position: absolute;
+  width: 100%;
+}
+
+/* a paw print instead of the line */
+[data-ui="raccoon"] .nav a[aria-current]::after {
+  bottom: -0.32rem;
   height: 15px;
   left: 50%;
   -webkit-mask: url("../ornaments/paw.svg") center / contain no-repeat;
   mask: url("../ornaments/paw.svg") center / contain no-repeat;
-  opacity: 0;
-  position: absolute;
   transform: translateX(-50%) rotate(-8deg);
   width: 15px;
-}
-
-.nav a[aria-current]::after {
-  background: var(--quinacridone);
-  opacity: 1;
 }
 
 /* ------------------------------------------------------------------ footer */
@@ -586,13 +635,18 @@ hr {
   margin-top: 2.1rem;
 }
 
-/* the plate: Chebyshev's polynomial on graph paper, with Nina in front of it */
+/* the plate: Chebyshev's polynomial on graph paper */
 .hero-art {
   grid-area: art;
   isolation: isolate;
   margin: 0;
-  padding: 1rem 2.6rem 4.6rem 0.6rem;
+  padding: 1rem 0.6rem 2.4rem;
   position: relative;
+}
+
+/* room for Nina in front of the plate */
+[data-ui="raccoon"] .hero-art {
+  padding: 1rem 2.6rem 4.6rem 0.6rem;
 }
 
 .hero-art::before {
@@ -940,10 +994,24 @@ hr {
   box-shadow: 0 0 0 4px var(--viridian-wash);
 }
 
-.filter img {
+.filter-icon {
+  background: var(--graphite);
+  flex: none;
+  height: 21px;
+  margin: 0 0.25rem 0 0.7rem;
+  -webkit-mask: url("../ornaments/search.svg") center / contain no-repeat;
+  mask: url("../ornaments/search.svg") center / contain no-repeat;
+  width: 21px;
+}
+
+/* Nina with her magnifying glass instead of the icon */
+[data-ui="raccoon"] .filter-icon {
+  display: none;
+}
+
+.filter-nina {
   height: 46px;
   margin: -0.5rem 0 -0.35rem;
-  transition: transform 260ms var(--ease-spring);
   width: 46px;
 }
 
@@ -1304,7 +1372,7 @@ hr {
 }
 
 /* Nina's paw print in front of the page that one is reading */
-.navcat li a[aria-current="page"]::before {
+[data-ui="raccoon"] .navcat li a[aria-current="page"]::before {
   background: var(--hue);
   content: "";
   height: 13px;
@@ -1514,7 +1582,7 @@ hr {
   margin: 1.6rem 0 0.4rem;
 }
 
-/* the introduction of a page: a note on paper, with Nina peeking over its edge */
+/* the introduction of a page: a note on paper */
 .sec.intro {
   --margin-line: 1.15rem;
   background:
@@ -1524,9 +1592,14 @@ hr {
   border-radius: var(--cut);
   font-size: 1.07rem;
   line-height: 1.76;
-  margin: 5.2rem 0 2.6rem; /* room for Nina below a title or a paragraph */
+  margin: 2rem 0 2.6rem;
   padding: 1.4rem 1.7rem 0.4rem 2.15rem;
   position: relative;
+}
+
+/* room for Nina, who peeks over the edge of the note, below a title or a paragraph */
+[data-ui="raccoon"] .sec.intro {
+  margin-top: 5.2rem;
 }
 
 .sec.intro > p:first-of-type {
@@ -1539,22 +1612,24 @@ hr {
   position: absolute;
   right: 1.6rem;
   top: -73px;
-  transform-origin: 50% 100%;
-  transition: transform 300ms var(--ease-spring);
   width: 112px;
 }
 
-/* "Numerical results": a page from a lab notebook, with Nina and her clipboard on top.
-   Every result follows its setup; the setup sits behind a toggle. */
+/* "Numerical results": a page from a lab notebook. Every result follows its setup; the setup sits behind a toggle. */
 .sec.numerics {
   background:
     radial-gradient(circle, rgba(62, 99, 151, 0.17) 1.1px, transparent 1.6px) 11px 11px / 22px 22px,
     var(--paper-lab);
   border: 1px solid var(--paper-lab-edge);
   border-radius: 19px 13px 20px 14px / 14px 20px 13px 19px;
-  margin: 6.4rem 0 2.6rem;
+  margin: 3rem 0 2.6rem;
   padding: 0.75rem 1.7rem 0.8rem;
   position: relative;
+}
+
+/* room for Nina with her clipboard on top of the page */
+[data-ui="raccoon"] .sec.numerics {
+  margin-top: 6.4rem;
 }
 
 .sec.numerics h2 {
@@ -1581,8 +1656,6 @@ hr {
   position: absolute;
   right: 1.5rem;
   top: -119px;
-  transform-origin: 50% 100%;
-  transition: transform 300ms var(--ease-spring);
   width: 104px;
 }
 
@@ -2165,8 +2238,6 @@ details.num-setup[open] {
 .listing-nina,
 .header-nina {
   height: auto;
-  transform-origin: 50% 90%;
-  transition: transform 320ms var(--ease-spring);
 }
 
 .listing-nina {
@@ -2706,7 +2777,7 @@ a.citation {
   font-size: 1.0625rem;
 }
 
-.prose .guide-post .sec.numerics {
+[data-ui="raccoon"] .prose .guide-post .sec.numerics {
   margin-top: 6.6rem;
 }
 
@@ -2739,15 +2810,15 @@ a.citation {
   width: 86px;
 }
 
-/* Nina with her diploma sits on the line above the publications */
-.page-about #publications {
+/* Nina with her diploma sits on a line above the publications */
+[data-ui="raccoon"] .page-about #publications {
   border-bottom: 1px solid var(--pencil-soft);
   margin-bottom: 1.2rem;
   padding: 1.6rem 0 1rem;
   position: relative;
 }
 
-.page-about #publications::after {
+[data-ui="raccoon"] .page-about #publications::after {
   background: url("../ornaments/nina-scholar.webp") center bottom / contain no-repeat;
   bottom: 0;
   content: "";
@@ -2943,17 +3014,35 @@ a.citation {
     display: none;
   }
 
+  /* an angle that points to the right, and down when the list is open */
   .navbox > summary::before {
-    background: var(--viridian);
+    border: solid var(--viridian);
+    border-width: 0 2px 2px 0;
     content: "";
-    height: 16px;
-    -webkit-mask: url("../ornaments/paw.svg") center / contain no-repeat;
-    mask: url("../ornaments/paw.svg") center / contain no-repeat;
+    height: 8px;
+    margin: 0 0.2rem 0 0.1rem;
+    transform: rotate(-45deg);
     transition: transform 260ms var(--ease-spring);
-    width: 16px;
+    width: 8px;
   }
 
   .navbox[open] > summary::before {
+    transform: translateY(-2px) rotate(45deg);
+  }
+
+  /* a paw print instead of the angle */
+  [data-ui="raccoon"] .navbox > summary::before {
+    background: var(--viridian);
+    border: 0;
+    height: 16px;
+    margin: 0;
+    -webkit-mask: url("../ornaments/paw.svg") center / contain no-repeat;
+    mask: url("../ornaments/paw.svg") center / contain no-repeat;
+    transform: none;
+    width: 16px;
+  }
+
+  [data-ui="raccoon"] .navbox[open] > summary::before {
     transform: rotate(180deg);
   }
 
@@ -3069,6 +3158,11 @@ a.citation {
   :root {
     --header-h: 6rem;
     --pad: 1.1rem;
+    --trail: url("../ornaments/dots-short.svg");
+  }
+
+  [data-ui="raccoon"] {
+    --trail: url("../ornaments/tracks-short.svg");
   }
 
   .header-inner {
@@ -3107,7 +3201,11 @@ a.citation {
     padding: 0.35rem 0 0.75rem;
   }
 
-  .nav a::after {
+  .nav a[aria-current]::after {
+    bottom: 0.42rem;
+  }
+
+  [data-ui="raccoon"] .nav a[aria-current]::after {
     bottom: 0;
     height: 13px;
     width: 13px;
@@ -3171,8 +3269,12 @@ a.citation {
 
   .sec.intro {
     --margin-line: 0.8rem;
-    margin-top: 4.3rem;
+    margin-top: 1.6rem;
     padding: 1.1rem 1.1rem 0.15rem 1.55rem;
+  }
+
+  [data-ui="raccoon"] .sec.intro {
+    margin-top: 4.3rem;
   }
 
   /* the quick reference: technique and summary fit on a phone, the other columns scroll into view */
@@ -3199,13 +3301,6 @@ a.citation {
 
   .crumb .crumb-cat::before {
     display: none;
-  }
-
-  hr,
-  .trail,
-  .site-footer::before {
-    -webkit-mask-image: url("../ornaments/tracks-short.svg");
-    mask-image: url("../ornaments/tracks-short.svg");
   }
 
   .intro-nina {
@@ -3311,6 +3406,10 @@ a.citation {
   }
 
   .hero-art {
+    padding: 0.8rem 0.2rem 1.6rem;
+  }
+
+  [data-ui="raccoon"] .hero-art {
     padding: 0.8rem 1.4rem 3.4rem 0.2rem;
   }
 

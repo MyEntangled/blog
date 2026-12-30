@@ -1,9 +1,12 @@
-"""Draws Nina's paw print and her trail of tracks (public/ornaments/paw.svg, tracks.svg, tracks-short.svg).
+"""Draws the dividers of the site: Nina's tracks for the raccoon version, and dots for the standard version.
+
+Files in public/ornaments/: paw.svg, tracks.svg, tracks-short.svg, dots.svg, dots-short.svg.
 
 The print is a raccoon's front foot: a broad palm pad and five long, separated toes, like a small hand.
 The trail crosses [-1, 1] with one print at each Chebyshev node of degree N, so the steps become
 shorter towards the two ends, where the nodes crowd. The short trail, with fewer prints, is for phones.
-The site colours all three files through a CSS mask.
+The dots sit at Chebyshev nodes too. They are smaller than the prints, so there are more of them.
+The site colours all these files through a CSS mask.
 
     python3 scripts/ornaments/tracks.py
 """
@@ -15,6 +18,7 @@ N = 10                      # number of prints in the trail
 WIDTH, HEIGHT = 640, 34     # size of the trail
 PRINT = 19                  # size of one print in the trail
 GAP = 5.2                   # vertical offset between the left and the right foot
+DOTS = 22                   # number of dots in the divider of the standard version
 
 
 def toe(cx, cy, rx, ry, angle):
@@ -51,9 +55,17 @@ def trail(n=N, width=WIDTH, height=HEIGHT, size=PRINT, gap=GAP, margin=14):
     return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}">{"".join(prints)}</svg>\n'
 
 
+def dots(n=DOTS, width=WIDTH, height=HEIGHT, radius=1.9, margin=14):
+    half = (width - 2 * margin) / 2
+    xs = [width / 2 - half * math.cos((2 * k + 1) * math.pi / (2 * n)) for k in range(n)]
+    circles = "".join(f'<circle cx="{x:.2f}" cy="{height / 2:g}" r="{radius:g}"/>' for x in xs)
+    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}">{circles}</svg>\n'
+
+
 if __name__ == "__main__":
     files = (("paw.svg", paw()), ("tracks.svg", trail()),
-             ("tracks-short.svg", trail(n=8, width=360, height=34, size=17, gap=4.8, margin=10)))
+             ("tracks-short.svg", trail(n=8, width=360, height=34, size=17, gap=4.8, margin=10)),
+             ("dots.svg", dots()), ("dots-short.svg", dots(n=16, width=360, height=34, radius=1.8, margin=10)))
     for name, svg in files:
         with open(os.path.join(OUT, name), "w") as f:
             f.write(svg)

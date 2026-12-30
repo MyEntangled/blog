@@ -814,9 +814,11 @@ const PAGE_ICONS = {
   about: { icon: "nina-wave.webp", wash: "teal" }
 };
 
-// A raccoon illustration on a watercolor wash (both in public/ornaments/).
+// A raccoon illustration on a watercolor wash (both in public/ornaments/). Like every picture of Nina, it
+// has the class "raccoon-only": the standard version of the site hides it. With loading="lazy", a hidden
+// picture is not downloaded either.
 function renderNina(site, icon, wash, className, width, height) {
-  return `<span class="nina-art wash-${escapeAttr(wash)}"><img class="${escapeAttr(className)}" src="${withBase(`/ornaments/${icon}`, site)}" alt="" width="${width}" height="${height}"></span>`;
+  return `<span class="nina-art raccoon-only wash-${escapeAttr(wash)}"><img class="${escapeAttr(className)}" src="${withBase(`/ornaments/${icon}`, site)}" alt="" width="${width}" height="${height}" loading="lazy"></span>`;
 }
 
 function renderListingHeader({ site, kicker = "", title, text = "", icon = "", wash = "teal" }) {
@@ -1025,6 +1027,9 @@ function layout({ site, title, description, url, active, content, hasMath = fals
       };
     </script>
     <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>` : "";
+  // The site has two versions (see src/scripts/site.js). This line applies the version that a reader has
+  // chosen before the page is drawn, so that the other version never flashes up.
+  const versionScript = `<script>try { if (localStorage.getItem("myentangled-ui") === "raccoon") document.documentElement.setAttribute("data-ui", "raccoon"); } catch (error) {}</script>`;
   const preloadFont = (file) => `<link rel="preload" href="${withBase(`/fonts/${file}`, site)}" as="font" type="font/woff2" crossorigin>`;
 
   return `<!doctype html>
@@ -1048,6 +1053,7 @@ function layout({ site, title, description, url, active, content, hasMath = fals
   ${preloadFont("fira-sans-latin-400-normal.woff2")}
   ${preloadFont("fira-sans-latin-600-normal.woff2")}
   ${head}
+  ${versionScript}
   <link rel="stylesheet" href="${withBase("/styles/site.css", site)}">
   <script>window.__BLOG_BASE_PATH__ = ${JSON.stringify(site.basePath)};</script>
   <script defer src="${withBase("/scripts/site.js", site)}"></script>
@@ -1068,10 +1074,11 @@ function renderHeader(site, active, url) {
     return `<a href="${withBase(item.href, site)}"${current}>${escapeHtml(item.label)}</a>`;
   }).join("");
 
+  // Three clicks on the raccoon switch between the two versions of the site, and she winks (src/scripts/site.js).
   return `<header class="site-header">
     <div class="header-inner">
-      <a class="brand" href="${withBase("/", site)}" aria-label="${escapeAttr(site.title)} home">
-        <img class="brand-mark" src="${withBase("/ornaments/nina-face.webp", site)}" alt="" width="46" height="46">
+      <a class="brand" href="${withBase("/", site)}" aria-label="${escapeAttr(site.title)} home" data-brand>
+        <span class="brand-mark" data-brand-mark><img class="brand-face" src="${withBase("/ornaments/nina-face.webp", site)}" alt="" width="46" height="46" draggable="false"><span class="brand-wink"></span></span>
         <span class="brand-name">${escapeHtml(site.title)}</span>
       </a>
       <nav class="nav" aria-label="Primary navigation">

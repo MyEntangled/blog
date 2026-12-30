@@ -207,20 +207,21 @@ export async function buildQsp({ root, distDir, site, layout, withBase, errors, 
       .replace(/\s*<em>Result:<\/em>\s*([a-z]?)/g, (_, ch) => `<br><span class="lbl lbl-result">Result</span> ${ch.toUpperCase()}`);
   }
 
-  // The introduction of a page is the text above the first line "***". It becomes a paper note with Nina
-  // on top, and the box with the key facts follows it. After that, every h2 starts a section, and
-  // "Numerical results" becomes a notebook page with Nina and her clipboard.
+  // The introduction of a page is the text above the first line "***". It becomes a paper note, and the box
+  // with the key facts follows it. After that, every h2 starts a section, and "Numerical results" becomes a
+  // notebook page. In the raccoon version of the site, Nina peeks over the note, and she stands on the
+  // notebook page with her clipboard.
   function sectionize(html, facts = "") {
     const rule = html.match(/<hr\s*\/?>/);
     const intro = rule
-      ? `<div class="sec intro"><img class="intro-nina" src="${href("/ornaments/nina-peek.webp")}" alt="" width="112" height="74" loading="lazy">${html.slice(0, rule.index)}</div>`
+      ? `<div class="sec intro"><img class="intro-nina raccoon-only" src="${href("/ornaments/nina-peek.webp")}" alt="" width="112" height="74" loading="lazy">${html.slice(0, rule.index)}</div>`
       : "";
     const sections = (rule ? html.slice(rule.index + rule[0].length) : html)
       .split(/(?=<h2)/)
       .filter((c) => c.trim())
       .map((c) => {
         if (/^<h2[^>]*>Numerical results/.test(c)) {
-          return `<section class="sec numerics"><img class="numerics-nina" src="${href("/ornaments/nina-measure.webp")}" alt="" width="104" height="129" loading="lazy">${numericsMarkup(c)}</section>`;
+          return `<section class="sec numerics"><img class="numerics-nina raccoon-only" src="${href("/ornaments/nina-measure.webp")}" alt="" width="104" height="129" loading="lazy">${numericsMarkup(c)}</section>`;
         }
         return c.startsWith("<h2") ? `<section class="sec">${c}</section>` : `<div class="sec">${c}</div>`;
       });
@@ -408,7 +409,7 @@ ${body}`;
   </div>
   <figure class="hero-art">
     <div class="hero-card">${sketch}</div>
-    <img class="hero-nina" src="${href("/media/nina-hero.webp")}" alt="Nina, the MyEntangled raccoon, holding the Greek letter Psi" width="560" height="686">
+    <img class="hero-nina raccoon-only" src="${href("/media/nina-hero.webp")}" alt="Nina, the MyEntangled raccoon, holding the Greek letter Psi" width="560" height="686" loading="lazy">
   </figure>
 </section>
 <div class="trail" aria-hidden="true"></div>
@@ -435,7 +436,7 @@ ${body}`;
     main += `<section id="techniques" class="cats" aria-labelledby="techniques-title">
   <div class="cats-head">
     <h2 id="techniques-title" class="section-title">Techniques by stage</h2>
-    <label class="filter" for="q"><img src="${href("/ornaments/nina-search.webp")}" alt="" width="56" height="56"><span class="filter-label">Filter</span><input id="q" type="search" placeholder="e.g. inverse, Chebyshev, Gibbs" autocomplete="off" data-filter-input></label>
+    <label class="filter" for="q"><span class="filter-icon" aria-hidden="true"></span><img class="filter-nina raccoon-only" src="${href("/ornaments/nina-search.webp")}" alt="" width="56" height="56" loading="lazy"><span class="filter-label">Filter</span><input id="q" type="search" placeholder="e.g. inverse, Chebyshev, Gibbs" autocomplete="off" data-filter-input></label>
   </div>
   <p class="filter-empty" hidden data-filter-empty>No technique matches this filter.</p>`;
     for (const stage of STAGES) {
